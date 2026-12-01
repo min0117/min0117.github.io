@@ -208,12 +208,12 @@ a:hover .link-line::after,a:focus-visible .link-line::after{transform:scaleX(1);
 .p-row{display:grid;grid-template-columns:1fr 1fr;gap:1vw}
 .p-img{position:relative;overflow:hidden;border-radius:3px;background:#f3f3f1}
 
-.p-screens{background:var(--panel);border-radius:3px;padding:4.5vw 3vw 4vw;margin-top:1vw}
+.p-screens{padding:5vw 0 2vw;margin-top:1vw}
 .p-screens-lead{margin:0 0 3.5vw;font:500 1.25vw/1.5 "Noto Sans KR",var(--f-sans);word-break:keep-all}
 .p-screens-row{display:grid;grid-template-columns:repeat(4,1fr);gap:2vw;align-items:start}
 .p-screen{margin:0;display:flex;flex-direction:column;gap:1.4vw}
 .p-screen:nth-child(even){margin-top:3vw}
-.p-screen img{display:block;width:100%;height:auto;filter:drop-shadow(0 1vw 1.4vw rgba(150,40,60,.12))}
+.p-screen img{display:block;width:100%;height:auto;filter:drop-shadow(0 .8vw 1.2vw rgba(0,0,0,.08))}
 .p-screen figcaption{display:flex;flex-direction:column;gap:.35vw;font-size:.85vw;line-height:1.55;color:#555;word-break:keep-all}
 .p-screen figcaption b{font:700 1.04vw/1.3 "Noto Sans KR",var(--f-sans);color:var(--w-ink)}
 .p-screen-num{font-size:.75vw;font-weight:500;color:var(--accent)}
@@ -268,7 +268,7 @@ a:hover .link-line::after,a:focus-visible .link-line::after{transform:scaleX(1);
   .p-next small{font-size:3vw}
   .p-images{padding:0;gap:2vw}
   .p-row{gap:2vw}
-  .p-screens{padding:9vw 5vw}
+  .p-screens{padding:10vw 0 4vw}
   .p-screens-lead{font-size:4vw;margin-bottom:8vw}
   .p-screens-row{grid-template-columns:1fr 1fr;gap:9vw 5vw}
   .p-screen{gap:3vw}
