@@ -74,6 +74,11 @@
 
   /* ---------- 2. render ---------- */
   const ARROW = '<svg class="w-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>';
+  // a cover/image path ending in .mp4 or .webm becomes a muted looping video (poster = same name .jpg)
+  const isVideo = src => /\.(mp4|webm)$/i.test(src);
+  const media = (src, attrs = '') => isVideo(src)
+    ? `<video src="${src}" poster="${src.replace(/\.(mp4|webm)$/i, '.jpg')}" ${reduce ? '' : 'autoplay'} muted loop playsinline preload="metadata" ${attrs}></video>`
+    : `<img src="${src}" ${attrs}>`;
   const line = (txt, cls = '') => `<span class="line"><span${cls ? ` class="${cls}"` : ''}>${txt}</span></span>`;
 
   function renderWork() {
@@ -85,7 +90,7 @@
       const style = [l.col && `--col:${l.col}`, l.ratio && `--ratio:${l.ratio}`, l.offset && `--offset:${l.offset}`].filter(Boolean).join(';');
       return `
       <a class="w-card" href="#work-${p.id}" style="${style}" aria-label="${p.title} — ${p.category}, ${p.year}">
-        <div class="w-media"><div class="w-par"><img src="${p.cover}" alt="" loading="${i < 2 ? 'eager' : 'lazy'}">${p.hover ? `<img class="w-hover" src="${p.hover}" alt="" loading="lazy">` : ''}</div></div>
+        <div class="w-media"><div class="w-par">${media(p.cover, `alt="" loading="${i < 2 ? 'eager' : 'lazy'}"`)}${p.hover ? `<img class="w-hover" src="${p.hover}" alt="" loading="lazy">` : ''}</div></div>
         <div class="w-info">
           <i class="w-border"></i>
           ${line(pad(i + 1), 'w-num')}
@@ -102,7 +107,7 @@
   function renderProject(id) {
     const i = PROJECTS.findIndex(p => p.id === id), p = PROJECTS[i];
     const next = PROJECTS[(i + 1) % PROJECTS.length];
-    const img = src => `<figure class="p-img" style="margin:0"><img src="${src}" alt="${p.title}"></figure>`;
+    const img = src => `<figure class="p-img" style="margin:0">${media(src, `alt="${p.title}"`)}</figure>`;
     $('#page-project').innerHTML = `
       <section class="project" data-id="${p.id}">
         <div class="p-info">
@@ -274,7 +279,7 @@
     rise($$('.line > span', info), .05, .05);           // reference: project page lines, 0.05s apart
     draw($('.w-border', info), .2);
     $$('.p-img').forEach((box, i) => {
-      const img = $('img', box);
+      const img = $('img, video', box);
       gsap.set(box, { clipPath: 'inset(100% 0% 0% 0%)' });
       gsap.set(img, { scale: 1.18 });
       const open = () => gsap.timeline()
