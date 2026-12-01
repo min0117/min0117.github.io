@@ -305,8 +305,7 @@
       .from('.select-dot', { scale: 0, duration: .5, stagger: .08 }, 1.4)
       .add(rise('.select-word .line > span', 0), 1.05)
       .add(rise('.big-r .line > span', 0), 1.2)
-      .from('.folder-ic', { y: px(40), opacity: 0, duration: 1.1, stagger: .12 }, 1.3)
-      .add(rise('.just .line > span', 0, .06), 1.4);
+      .from('.folder-ic', { y: px(40), opacity: 0, duration: 1.1, stagger: .12 }, 1.3);
     // cursor: starts at the selection's corner handle, glides to the toolkit folder and "selects" it
     const cur = $('#cursor'), dot = $('.select-dot.tr'), kit = $('[data-open="winKit"].folder-ic');
     const c = cur.getBoundingClientRect(), d = dot.getBoundingClientRect();
