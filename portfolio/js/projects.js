@@ -29,8 +29,8 @@ window.PROJECTS = [
     title: 'Emora',
     category: 'UI/UX Design',
     year: '2026',
-    cover: 'assets/work/emora-cover.png',
-    hover: 'assets/work/emora-hover.jpg',   // optional: image shown when the WORK card is hovered
+    cover: 'assets/work/emora-hover.jpg',
+    hover: 'assets/work/emora-cover.png',   // optional: image shown when the WORK card is hovered
     images: ['assets/work/emora-mockup.jpg'],
     roles: ['UI/UX Design', 'Graduation Project'],
     description: ['일상 속 감정 변화와 충동적 행동에 주목하여, 사용자가 자신의 감정을 이해하고 능동적으로 관리할 수 있도록 설계했습니다.'],
