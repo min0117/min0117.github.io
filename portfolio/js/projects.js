@@ -13,6 +13,9 @@
                Put two paths in [ ] to show them side by side.
      Put your files in assets/ and change the paths below.
 
+   ▸ FEATURES (optional) – a walkthrough under the images:
+     features: [{ label, title, text, shots: ['img', ...] }], plus accent / panel colours
+
    ▸ LINK (optional)
      live    – a website address; the project page then shows "Visit website ↗"
 
@@ -82,6 +85,22 @@ window.PROJECTS = [
       '자신의 피부 톤과 맞지 않아 사용하지 않는 화장품이 버려지는 문제에 주목하여, 퍼스널 컬러 기반의 중고 화장품 거래 플랫폼을 기획했습니다.',
       '맞춤형 제품 탐색과 상세 정보, 판매자 채팅 등의 거래 기능을 설계하여 사용자에게는 효율적인 소비 경험을 제공하고, 화장품의 지속 가능한 재사용을 유도하는 UI/UX 디자인 작업입니다.'
     ],
+    // feature walkthrough shown under the images on the project page (optional)
+    accent: '#E8506A',
+    panel: '#FEF4F5',
+    features: [
+      { label: '홈', title: '맞춤 상품 탐색', text: '내 톤에 맞는 제품을\n쉽게 탐색할 수 있습니다.', shots: ['s01'] },
+      { label: '카테고리', title: '카테고리별 상품 탐색', text: '원하는 브랜드의 제품을\n한눈에 탐색할 수 있습니다.', shots: ['s02'] },
+      { label: '제품상세', title: '제품 정보 확인', text: '제품 정보를 확인합니다.', shots: ['s03'] },
+      { label: '채팅', title: '판매자와 소통', text: '거래 전 궁금한 내용을\n직접 문의할 수 있습니다.', shots: ['s04', 's05'] },
+      { label: '좋아요', title: '관심 상품 관리', text: '관심 있는 제품을 저장하고\n판매 전까지 확인할 수 있습니다.', shots: ['s06', 's07'] },
+      { label: '제품등록 1', title: '판매하기', text: '제품 상태를 보여줄 사진을\n등록할 수 있습니다.', shots: ['s08'] },
+      { label: '제품등록 2', text: '제품의 기본 정보를\n입력할 수 있습니다.', shots: ['s09'] },
+      { label: '제품등록 3', text: '사용 상태와 잔량 등\n제품 상태를 등록할 수 있습니다.', shots: ['s10'] },
+      { label: '제품등록 4', text: '제품과 어울리는 톤을\n설정할 수 있습니다.', shots: ['s11'] },
+      { label: '제품등록 5', text: '제품에 적합한 피부타입 정보를\n등록할 수 있습니다.', shots: ['s12'] },
+      { label: '마이페이지', title: '마이페이지', text: '내 거래와 활동을\n한눈에 관리할 수 있습니다.', shots: ['s13'] }
+    ].map(f => ({ ...f, shots: f.shots.map(s => `assets/work/retone/${s}.jpg`) })),
     layout: { col: '1 / 7', ratio: '2 / 1', offset: '0vw' }
   },
   {

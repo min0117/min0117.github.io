@@ -207,6 +207,15 @@ a:hover .link-line::after,a:focus-visible .link-line::after{transform:scaleX(1);
 .p-images{display:flex;flex-direction:column;gap:1vw;padding:0 2.5vw 2.5vw 0}
 .p-row{display:grid;grid-template-columns:1fr 1fr;gap:1vw}
 .p-img{position:relative;overflow:hidden;border-radius:3px;background:#f3f3f1}
+.p-features{background:var(--panel);border-radius:3px;padding:5vw 4vw;display:flex;flex-direction:column;gap:6vw;margin-top:1vw}
+.p-feat{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:3vw}
+.p-feat.flip .p-feat-text{order:2}
+.p-feat-label{margin:0 0 .7vw;font-size:.85vw;font-weight:500;color:var(--accent)}
+.p-feat-title{margin:0 0 1.2vw;font:700 1.75vw/1.25 "Noto Sans KR",var(--f-sans);letter-spacing:-.01em}
+.p-feat-body{margin:0;font-size:.94vw;line-height:1.6;color:#555}
+.p-feat-shots{display:flex;justify-content:center;align-items:flex-start;gap:1.6vw}
+.p-feat-shots img{display:block;width:11.5vw;height:auto;filter:drop-shadow(0 1.2vw 1.6vw rgba(150,40,60,.12))}
+.p-feat-shots img:nth-child(2){margin-top:5vw}
 .p-img :is(img,video){display:block;width:100%;height:auto;will-change:transform}
 
 @media (prefers-reduced-motion:reduce){
@@ -258,6 +267,13 @@ a:hover .link-line::after,a:focus-visible .link-line::after{transform:scaleX(1);
   .p-next small{font-size:3vw}
   .p-images{padding:0;gap:2vw}
   .p-row{gap:2vw}
+  .p-features{padding:10vw 6vw;gap:14vw}
+  .p-feat{grid-template-columns:1fr;gap:6vw}
+  .p-feat.flip .p-feat-text{order:0}
+  .p-feat-label{font-size:3.2vw;margin-bottom:2vw}
+  .p-feat-title{font-size:5.6vw;margin-bottom:3vw}
+  .p-feat-body{font-size:3.8vw}
+  .p-feat-shots img{width:38vw}
 }
 /* =========================================================
    PAGE TRANSITION (reference: .transition-overlay)
