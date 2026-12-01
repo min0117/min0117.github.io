@@ -151,8 +151,8 @@ body:has(.page-work.is-active),body:has(.page-project.is-active){background:var(
 .infos{position:relative;display:grid;grid-template-columns:1fr 1fr;align-items:start;padding-top:2.5vw}
 .w-border{position:absolute;left:0;top:0;width:100%;height:1px;background:var(--w-line);transform-origin:left}
 .infos-right{display:flex;justify-content:space-between;align-items:flex-start;gap:3vw}
-.infos-text{max-width:24vw;margin:0;font-size:1.55vw;line-height:1.2;word-break:keep-all}
-.infos-side{display:flex;flex-direction:column;align-items:flex-end;gap:.6vw;font-size:1.25vw}
+.infos-text{max-width:18vw;margin:0;font-size:1.16vw;line-height:1.2;word-break:keep-all}
+.infos-side{display:flex;flex-direction:column;align-items:flex-end;gap:.45vw;font-size:.94vw}
 .keywords{display:flex;gap:.8vw;color:var(--w-mute)}
 
 /* ---------- WORK list ----------
@@ -196,8 +196,8 @@ a:hover .link-line::after,a:focus-visible .link-line::after{transform:scaleX(1);
 .p-back{font-size:1vw;color:var(--w-mute);text-decoration:none}
 .p-title{margin:2.6vw 0 5vw;font:600 4.6vw/1 var(--f-display);font-variation-settings:"wdth" 100;letter-spacing:-.01em}
 .p-desc-box{position:relative;display:grid;grid-template-columns:1.2fr 2fr;align-items:start;padding-top:1.6vw}
-.p-date{margin:0;font-size:1.25vw}
-.p-details{display:flex;flex-direction:column;gap:2vw;font-size:1.25vw;line-height:1.35}
+.p-date{margin:0;font-size:.94vw}
+.p-details{display:flex;flex-direction:column;gap:1.5vw;font-size:.94vw;line-height:1.45}
 .p-cat{margin:0;color:var(--w-mute)}
 .p-desc{margin:0;word-break:keep-all}
 .p-desc .line{padding-bottom:.4em}
@@ -219,8 +219,9 @@ a:hover .link-line::after,a:focus-visible .link-line::after{transform:scaleX(1);
   .w-name{font-size:2.2vw}
   .w-meta{font-size:1.4vw}
   .w-num{font-size:1.2vw}
-  .infos-text{max-width:34vw;font-size:2vw}
-  .infos-side,.w-footer{font-size:1.6vw}
+  .infos-text{max-width:26vw;font-size:1.5vw}
+  .infos-side{font-size:1.2vw}
+  .w-footer{font-size:1.6vw}
 }
 
 /* ---------- Phone: one column, every image 4:3, larger type ---------- */
