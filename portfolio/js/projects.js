@@ -71,14 +71,17 @@ window.PROJECTS = [
     layout: { col: '3 / 13', ratio: '16 / 9', offset: '0vw' }
   },
   {
-    id: 'kon',
-    title: 'K:ON',
-    category: 'Service Design',
-    year: '2025',
-    cover: 'assets/work/kon-cover.svg',
-    images: ['assets/work/kon-cover.svg'],
-    roles: ['Service Design'],
-    description: ['예시 · 프로젝트 설명을 입력하세요.'],
+    id: 'retone',
+    title: 'Retone',
+    category: 'UI/UX Design',
+    year: '2026',
+    cover: 'assets/work/retone-cover.svg',
+    images: ['assets/work/retone-cover.svg'],
+    roles: ['UI/UX Design', 'App Design'],
+    description: [
+      '자신의 피부 톤과 맞지 않아 사용하지 않는 화장품이 버려지는 문제에 주목하여, 퍼스널 컬러 기반의 중고 화장품 거래 플랫폼을 기획했습니다.',
+      '맞춤형 제품 탐색과 상세 정보, 판매자 채팅 등의 거래 기능을 설계하여 사용자에게는 효율적인 소비 경험을 제공하고, 화장품의 지속 가능한 재사용을 유도하는 UI/UX 디자인 작업입니다.'
+    ],
     layout: { col: '1 / 6', ratio: '3 / 4', offset: '0vw' }
   },
   {
