@@ -131,6 +131,16 @@
         </div>
         <div class="p-images">
           ${(p.images || [p.cover]).map(it => Array.isArray(it) ? `<div class="p-row">${it.map(img).join('')}</div>` : img(it)).join('')}
+          ${p.features ? `<div class="p-features" style="--accent:${p.accent || 'var(--w-blue)'};--panel:${p.panel || '#f6f6f4'}">
+            ${p.features.map((f, k) => `<section class="p-feat${k % 2 ? ' flip' : ''}">
+              <div class="p-feat-text">
+                <p class="p-feat-label">${f.label}</p>
+                ${f.title ? `<h2 class="p-feat-title">${f.title}</h2>` : ''}
+                <p class="p-feat-body">${f.text.replace(/\n/g, '<br>')}</p>
+              </div>
+              <div class="p-feat-shots">${f.shots.map(s => `<img src="${s}" alt="${p.title} — ${f.title || f.label}" loading="lazy">`).join('')}</div>
+            </section>`).join('')}
+          </div>` : ''}
         </div>
       </section>`;
     document.title = `${p.title} — 박민서 Work`;
@@ -274,7 +284,19 @@
     });
   }
 
+  function featureReveal() {
+    $$('.p-feat').forEach(f => {
+      const t = $$('.p-feat-text > *', f), s = $$('.p-feat-shots img', f);
+      gsap.set(t, { y: 24, opacity: 0 }); gsap.set(s, { y: 60, opacity: 0 });
+      ScrollTrigger.create({ trigger: f, start: 'top 82%', once: true, onEnter: () => {
+        gsap.to(s, { y: 0, opacity: 1, duration: 1.1, ease: EASE.text, stagger: .12 });
+        gsap.to(t, { y: 0, opacity: 1, duration: 1, ease: EASE.text, stagger: .08, delay: .15 });
+      }});
+    });
+  }
+
   function projectIntro() {
+    featureReveal();
     const info = $('.p-info');
     rise($$('.line > span', info), .05, .05);           // reference: project page lines, 0.05s apart
     draw($('.w-border', info), .2);
