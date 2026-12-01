@@ -149,7 +149,6 @@ body:has(.page-work.is-active),body:has(.page-project.is-active){background:var(
 .infos-right{display:flex;justify-content:space-between;align-items:flex-start;gap:3vw}
 .infos-text{max-width:18vw;margin:0;font-size:1.16vw;line-height:1.2;word-break:keep-all}
 .infos-side{display:flex;flex-direction:column;align-items:flex-end;gap:.45vw;font-size:.94vw}
-.keywords{display:flex;gap:.8vw;color:var(--w-mute)}
 
 /* ---------- WORK list ----------
    12-column grid. Each project picks its own column span, image ratio and
@@ -231,7 +230,6 @@ a:hover .link-line::after,a:focus-visible .link-line::after{transform:scaleX(1);
   .infos-right{flex-direction:column;gap:7vw}
   .infos-text{max-width:none;font-size:4.2vw}
   .infos-side{align-items:flex-start;font-size:3.6vw;gap:2vw}
-  .keywords{gap:3vw}
   .work-grid{display:flex;flex-direction:column;align-items:stretch;gap:13vw;padding:12vw 4vw 24vw}
   .w-card{margin-top:0}
   .w-media{aspect-ratio:4 / 3}
