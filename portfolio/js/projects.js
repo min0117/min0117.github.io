@@ -38,14 +38,17 @@ window.PROJECTS = [
     layout: { col: '1 / 8', ratio: '4 / 3', offset: '0vw' }
   },
   {
-    id: 'kon',
-    title: 'K:ON',
-    category: 'Service Design',
-    year: '2025',
-    cover: 'assets/work/kon-cover.svg',
-    images: ['assets/work/kon-cover.svg'],
-    roles: ['Service Design'],
-    description: ['예시 · 프로젝트 설명을 입력하세요.'],
+    id: 'funkita',
+    title: 'FUNKITA Campaign',
+    category: 'Branding',
+    year: '2026',
+    cover: 'assets/work/funkita-cover.svg',
+    images: ['assets/work/funkita-cover.svg'],
+    roles: ['Branding', 'Campaign Design'],
+    description: [
+      '호주 수영복 브랜드 FUNKITA의 대담한 컬러와 독창적인 패턴에 주목하여, 남들과 다른 개성을 자신감 있게 표현하는 브랜드 캠페인을 기획했습니다.',
+      '‘TOO BOLD TO BLEND IN.’을 중심으로 강렬한 색채와 역동적인 그래픽을 활용해 브랜드의 시각적 정체성을 강화하고, 이를 SNS 콘텐츠와 공간, 다양한 브랜드 경험으로 확장한 캠페인 디자인 작업입니다.'
+    ],
     layout: { col: '9 / 13', ratio: '4 / 5', offset: '16vw' }
   },
   {
@@ -66,13 +69,13 @@ window.PROJECTS = [
     layout: { col: '3 / 13', ratio: '16 / 9', offset: '0vw' }
   },
   {
-    id: 'funkita',
-    title: 'FUNKITA',
-    category: 'Brand Campaign',
+    id: 'kon',
+    title: 'K:ON',
+    category: 'Service Design',
     year: '2025',
-    cover: 'assets/work/funkita-cover.svg',
-    images: ['assets/work/funkita-cover.svg'],
-    roles: ['Brand Campaign'],
+    cover: 'assets/work/kon-cover.svg',
+    images: ['assets/work/kon-cover.svg'],
+    roles: ['Service Design'],
     description: ['예시 · 프로젝트 설명을 입력하세요.'],
     layout: { col: '1 / 6', ratio: '3 / 4', offset: '0vw' }
   },
