@@ -85,7 +85,7 @@
       const style = [l.col && `--col:${l.col}`, l.ratio && `--ratio:${l.ratio}`, l.offset && `--offset:${l.offset}`].filter(Boolean).join(';');
       return `
       <a class="w-card" href="#work-${p.id}" style="${style}" aria-label="${p.title} — ${p.category}, ${p.year}">
-        <div class="w-media"><div class="w-par"><img src="${p.cover}" alt="" loading="${i < 2 ? 'eager' : 'lazy'}"></div></div>
+        <div class="w-media"><div class="w-par"><img src="${p.cover}" alt="" loading="${i < 2 ? 'eager' : 'lazy'}">${p.hover ? `<img class="w-hover" src="${p.hover}" alt="" loading="lazy">` : ''}</div></div>
         <div class="w-info">
           <i class="w-border"></i>
           ${line(pad(i + 1), 'w-num')}
