@@ -47,10 +47,10 @@ window.PROJECTS = [
     title: 'Yanolja Redesign',
     category: 'UI/UX Design',
     year: '2025',
-    cover: 'assets/ux-thumb.jpg',
+    cover: 'assets/ux-cover.jpg',
     images: [
-      'assets/ux-thumb.jpg',
-      ['assets/ux-home.png', 'assets/ux-ticket.png']
+      'assets/ux-cover.jpg',
+      ['assets/ux-home.webp', 'assets/ux-ticket.webp']
     ],
     roles: ['UI/UX Design', 'Redesign'],
     description: [
