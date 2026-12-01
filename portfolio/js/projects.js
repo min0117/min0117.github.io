@@ -11,6 +11,9 @@
                Put two paths in [ ] to show them side by side.
      Put your files in assets/ and change the paths below.
 
+   ▸ LINK (optional)
+     live    – a website address; the project page then shows "Visit website ↗"
+
    ▸ LAYOUT on the WORK page (desktop; phones always use one column, 4:3)
      col     – which of the 12 columns it spans, e.g. '1 / 8' (start / end)
      ratio   – image shape, e.g. '4 / 3', '4 / 5', '16 / 9'
@@ -24,11 +27,12 @@ window.PROJECTS = [
     id: 'emora',
     title: 'Emora',
     category: 'UI/UX Design',
-    year: '2025',
-    cover: 'assets/work/emora-cover.svg',
-    images: ['assets/work/emora-cover.svg'],
-    roles: ['UI/UX Design'],
-    description: ['예시 · 프로젝트 설명을 입력하세요.'],
+    year: '2026',
+    cover: 'assets/work/emora-cover.png',
+    images: ['assets/work/emora-cover.png'],
+    roles: ['UI/UX Design', 'Graduation Project'],
+    description: ['일상 속 감정 변화와 충동적 행동에 주목하여, 사용자가 자신의 감정을 이해하고 능동적으로 관리할 수 있도록 설계했습니다.'],
+    live: 'https://emora2026.github.io/emora___________2026/',   // optional: shows a "Visit website" link on the project page
     layout: { col: '1 / 8', ratio: '4 / 3', offset: '0vw' }
   },
   {

@@ -116,6 +116,7 @@
               <div class="p-details">
                 <p class="p-cat">${(p.roles || [p.category]).map(r => line(r)).join('')}</p>
                 <div class="p-desc">${(p.description || []).map(d => line(d)).join('')}</div>
+                ${p.live ? `<a class="p-live" href="${p.live}" target="_blank" rel="noopener">${line('<span class="link-line">Visit website</span> ↗')}</a>` : ''}
               </div>
             </div>
           </div>
