@@ -50,8 +50,14 @@ window.PROJECTS = [
     caseStudy: [
       { type: 'overview', label: 'Overview', title: '감정과 행동 사이에 틈을 만듭니다',
         text: 'emora는 서로 다른 감정이 얽힌 복합 감정을 알아차리고, 충동적으로 반응하기 전 잠시 멈출 틈을 만들어 주는 스마트워치 · 모바일 감정 케어 서비스입니다.' },
-      { type: 'gallery', label: 'Research', title: '충동 유형이 다른 4인의 심층 인터뷰',
-        text: '“감정을 알고 싶다”, “충동 대신 다른 행동을 하고 싶다”는 니즈를 찾고, 이를 바탕으로 두 명의 페르소나를 만들었습니다.', cols: 2, imgs: ['assets/work/emora/research.jpg', 'assets/work/emora/persona.jpg'] },
+      { type: 'research', label: 'Research', title: '충동 유형이 다른 4인의 심층 인터뷰',
+        text: '26~37세 스마트워치 사용자 4명을 인터뷰했습니다. 모두 충동 행동 대신 다른 행동을 원했지만, 감정의 원인과 대안을 찾기 어려워했습니다.',
+        items: [
+          { type: '(A) 회피 · 섭식', who: '대학원생, 26세', quote: '해야 할 일이 많아 불안하고 압박감을 느껴 미루거나 뭔가를 먹어요.', need: '현재 나의 감정 상태를 알고 싶다', insight: '충동 행동은 저마다 다른 복합감정의 반응' },
+          { type: '(B) 비교 · 소비', who: '직장인, 34세', quote: '친구의 좋은 상황을 보면 부럽고 조급한 마음이 들어 충동 소비하게 돼요.', need: '감정과 행동의 연결, 관계를 알고 싶다', insight: '단순한 해결을 넘어 반복되는 패턴 발견 필요' },
+          { type: '(C) 즉각 반응 · 소비', who: '프리랜서, 33세', quote: '바로 답장하기보다 잠깐 진정할 방법을 추천받고 싶어요.', need: '충동 행동이 아닌 다른 행동을 하고 싶다', insight: '충동 행동 전, 감정과 행동 사이의 틈 필요' },
+          { type: '(D) SNS · 음주', who: '자영업자, 37세', quote: '혼자 일해 지치고 힘들어서 술과 함께 SNS를 보게 돼요.', need: '가벼운 대안과 그 뒤의 변화를 알고 싶다', insight: '맞춤형 대안 제시와 실제 변화 확인 필요' }
+        ] },
       { type: 'concept', label: 'Design Concept', title: 'Flow like emotion', text: '감정처럼 흐르고, 유리처럼 투명하게. 그라데이션과 유리 질감으로 마음이 움직이는 순간을 표현했습니다.',
         keywords: [['Flexible', '감정에 따라 바뀌는 농도와 색'], ['Soft', '둥근 모서리와 낮은 대비'], ['Connected', '카드가 하나의 흐름으로']] },
       { type: 'gallery', label: 'Core Feature', title: '워치 알림에서 시작하는 감정 확인',

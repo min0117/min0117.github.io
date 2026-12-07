@@ -138,6 +138,11 @@
           <div class="cs-site-view">${s.pages.map((pg, n) => `<img src="${pg[1]}" alt="${pg[0]}" loading="lazy" class="${n ? '' : 'on'}">`).join('')}</div></div>
           <p class="cs-site-cap">${s.pages[0][2]}</p></div>`,
       outro: s => `<div class="cs-outro"><div><h3>배운 점</h3><p>${s.learned}</p></div><div><h3>다음에는</h3><p>${s.next}</p></div></div>`,
+      research: s => `<div class="cs-rs">${s.items.map(it => `<article class="cs-r">
+          <header><b>${it.type}</b><span>${it.who}</span></header>
+          <p class="cs-r-q">“${it.quote}”</p>
+          <div class="cs-r-n"><small>Needs</small><p>${it.need}</p></div>
+          <div class="cs-r-i"><small>Insight</small><p>${it.insight}</p></div></article>`).join('')}</div>`,
       gallery: s => `<div class="cs-gallery" style="--cols:${s.cols || 1}">${s.imgs.map(x => isVideo(x) ? media(x, 'class="cs-vid"') : im(x)).join('')}</div>`,
       solutions: s => `${s.note ? `<p class="cs-note">${s.note}</p>` : ''}<div class="cs-sols">${s.items.map(it => `<figure class="cs-sol">
           <div class="cs-scroll" data-lenis-prevent tabindex="0" aria-label="${it.tag} 화면 전체 보기">${im(it.img)}</div>
@@ -184,8 +189,6 @@
         <p class="tl-label">Poster</p>${posters(c)}`
     };
     return `<section class="tl" style="--cs:${p.accent || 'var(--w-blue)'}">
-      <div class="tl-cover"><img src="${L.cover}" alt="${p.title} 목차">
-        ${L.chapters.map((c, k) => `<button type="button" class="tl-hot" data-ch="${k}" style="left:${c.hot[0]}%;top:${c.hot[1]}%;width:${c.hot[2]}%;height:${c.hot[3]}%" aria-label="${c.num} ${c.name}"></button>`).join('')}</div>
       <nav class="tl-nav" role="tablist">${L.chapters.map((c, k) => `<button type="button" role="tab" data-ch="${k}" aria-selected="${!k}"><span>${c.num}</span>${c.name}</button>`).join('')}</nav>
       <div class="tl-stage">${L.chapters.map((c, k) => `<article class="tl-ch tl-${c.kind}" data-i="${k}"${k ? ' hidden' : ''}>${head(c)}${body[c.kind](c)}</article>`).join('')}</div>
     </section>`;
