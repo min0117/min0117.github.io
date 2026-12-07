@@ -136,7 +136,7 @@ window.PROJECTS = [
           { img: 'assets/work/yanolja/before-3.webp', title: '프로모션 중심 레저', text: '경험 탐색보다 혜택 배너가 먼저 보입니다.' },
           { img: 'assets/work/yanolja/before-4.webp', title: '판매 중심 교통', text: '이동 경험 추천보다 할인 상품이 먼저 강조됩니다.' }
         ] },
-      { type: 'persona', label: 'Persona', img: 'assets/work/yanolja/persona.webp', name: '김서연', meta: '26세 · 직장인 · 주말 여행을 즐기는 사용자',
+      { type: 'persona', label: 'Persona', img: 'assets/work/yanolja/persona.png', name: '김서연', meta: '26세 · 직장인 · 주말 여행을 즐기는 사용자',
         quote: '복잡한 검색 없이 감성 여행을 찾고 싶어요.', tags: ['감성 여행 추구', '주말 여행 선호', '26세 직장인'],
         pain: ['정보가 많아 원하는 내용을 찾기 어려움', '광고성 배너로 핵심 정보가 묻힘', '예약·일정 관리가 분산되어 불편함'],
         need: ['빠르게 여행 정보를 찾고 싶음', '복잡한 비교 없이 직관적으로 예약하고 싶음', '모바일에서 간편하게 일정·예약을 관리하고 싶음'] },
