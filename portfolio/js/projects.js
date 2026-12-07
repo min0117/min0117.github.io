@@ -54,7 +54,7 @@ window.PROJECTS = [
     category: 'Branding',
     year: '2026',
     summary: '‘TOO BOLD TO BLEND IN.’ 대담한 개성을 보여주는 수영복 브랜드 캠페인',
-    cover: 'assets/work/funkita-thumb.mp4',   // video thumbnail (poster: funkita-thumb.jpg)
+    cover: 'assets/work/funkita-cover.mp4',   // original logo animation (poster: funkita-cover.jpg)
     images: ['assets/work/funkita-campaign.jpg'],
     roles: ['Branding', 'Campaign Design'],
     description: [
@@ -62,7 +62,7 @@ window.PROJECTS = [
       '‘TOO BOLD TO BLEND IN.’을 중심으로 강렬한 색채와 역동적인 그래픽을 활용해 브랜드의 시각적 정체성을 강화하고, 이를 SNS 콘텐츠와 공간, 다양한 브랜드 경험으로 확장한 캠페인 디자인 작업입니다.'
     ],
     live: 'https://min0117.github.io/funkita/',
-    layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw' }
+    layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw', fit: 'contain', bg: '#000' }
   },
   {
     id: 'yanolja',
@@ -165,8 +165,8 @@ window.PROJECTS = [
     title: 'Shape & Color',
     category: 'Visual Communication',
     year: '2026',
-    summary: '기본 형태와 색의 반복으로 구조를 만든 포스터 시리즈',
-    cover: 'assets/work/shape-color-thumb.jpg',
+    summary: '서체 · 형태 · 색 · 이미지, 네 챕터로 풀어낸 시각 언어 실험',
+    cover: 'assets/work/shape-color-thumb.mp4',   // animated (poster: shape-color-thumb.jpg)
     images: [],
     roles: ['Visual Communication', 'Typography', 'Poster'],
     description: [
@@ -174,23 +174,37 @@ window.PROJECTS = [
       '각 챕터마다 요소를 분석하고, 그 결과를 포스터로 완성했습니다.'
     ],
     accent: '#1F7BFF',
-    // shown as a small website: cover = table of contents, each chapter = full pages viewed in a browser window
-    site: {
+    // interactive mini-site: cover = table of contents, 4 chapters rebuilt as live pages
+    lab: {
       cover: 'assets/work/sc/cover.jpg',
-      url: 'shape-and-color.web',
       chapters: [
-        { num: '01', name: '본고딕', sub: 'Noto Sans KR', hot: [17, 11, 31, 54],
-          text: '균일한 획과 단순한 구조의 한글 산세리프를 분석하고, 자간·행간·크기·굵기가 위계를 바꾸는 방식을 실험했습니다.',
-          pages: [['서체 분석', 'assets/work/sc/p1-1.webp'], ['자간 · 행간', 'assets/work/sc/p1-2.webp'], ['크기 · 무게', 'assets/work/sc/p1-3.webp']] },
-        { num: '02', name: 'Montserrat', sub: 'Geometric Sans', hot: [65, 11, 23, 20],
-          text: '원과 직선으로 이루어진 Geometric Sans를 Helvetica와 비교하고, 간격과 굵기에 따른 리듬을 포스터로 표현했습니다.',
-          pages: [['서체 분석', 'assets/work/sc/p2-1.webp'], ['자간 · 행간', 'assets/work/sc/p2-2.webp'], ['크기 · 무게', 'assets/work/sc/p2-3.webp']] },
-        { num: '03', name: '형태와 컬러풀', sub: 'Shape and Color', hot: [16, 68, 16, 25],
-          text: '파도는 반원, 심해는 사각형 레이어로 단순화하고 바다에서 뽑은 색으로 WAVE / DEPTH 포스터를 완성했습니다.',
-          pages: [['형태와 배색', 'assets/work/sc/p3-1.webp']] },
-        { num: '04', name: '이미지, 실사의 위력', sub: 'Form of Silence', hot: [68, 67, 17, 27],
-          text: '발레하는 손과 발에서 정적인 긴장감을 찾아, 세리프 서체와 기하 도형으로 FORM OF SILENCE / GRACE 포스터를 만들었습니다.',
-          pages: [['이미지와 포스터', 'assets/work/sc/p4-1.webp']] }
+        { num: '01', kind: 'type', name: '본고딕', sub: 'Noto Sans KR', hot: [17, 11, 31, 54],
+          font: '"Noto Sans KR", sans-serif', display: '본고딕', glyph: '가',
+          lead: '균형 잡힌 가독성',
+          text: '획 굵기 대비가 거의 없는 균일한 스트로크와 단순한 구조를 가진 한글 산세리프입니다. 자간·행간·크기·굵기를 바꿔 가며 정보의 위계가 어떻게 달라지는지 실험했습니다.',
+          facts: [['디자인', 'Adobe · Google'], ['출시', '2014'], ['분류', '산세리프']],
+          sample: '간격이 분위기를 만든다',
+          presets: [['강조문 · SemiBold −5%', 600, -5, 130, 64], ['강조문 · Bold −3%', 700, -3, 130, 64], ['설명문 · Regular 3%', 400, 3, 170, 24]],
+          posters: [['assets/work/sc/ko-poster1.jpg', '자간 행간 포스터'], ['assets/work/sc/ko-poster2.jpg', '숨을 참다'], ['assets/work/sc/ko-p3a.jpg', '本 · 기본이 구조를 만든다'], ['assets/work/sc/ko-p3b.jpg', '本 · 질감']] },
+        { num: '02', kind: 'type', name: 'Montserrat', sub: 'Geometric Sans', hot: [65, 11, 23, 20],
+          font: '"Montserrat", sans-serif', display: 'Montserrat', glyph: 'Aa',
+          lead: '기하학적 구조',
+          text: '원과 직선을 바탕으로 한 Geometric Sans입니다. Helvetica와 Q·R·g·a 같은 글자를 비교하고, 간격과 굵기에 따라 달라지는 리듬을 포스터로 표현했습니다.',
+          facts: [['디자인', 'Julieta Ulanovsky'], ['출시', '2011'], ['분류', 'Geometric Sans']],
+          sample: 'Spacing creates the atmosphere',
+          presets: [['Headline · SemiBold −2%', 600, -2, 120, 64], ['Headline · Black 0%', 900, 0, 115, 64], ['Body · Regular 5%', 400, 5, 165, 22]],
+          posters: [['assets/work/sc/en-poster1.jpg', 'mont serrat'], ['assets/work/sc/en-poster2.jpg', 'Urgent Rhythm'], ['assets/work/sc/en-p3a.jpg', 'FORCE'], ['assets/work/sc/en-p3b.jpg', 'FORCE · Texture']] },
+        { num: '03', kind: 'color', name: '형태와 컬러풀', sub: 'Shape and Color', hot: [16, 68, 16, 25],
+          lead: '바다의 움직임과 고요함',
+          text: '파도의 곡선은 반원으로, 심해의 깊이는 사각형 레이어로 단순화했습니다. 바다에서 뽑은 블루 계열에 핑크와 옐로로 포인트를 줬습니다.',
+          hero: 'assets/work/sc/sc-hero.jpg', shape: 'assets/work/sc/sc-shape.jpg',
+          palette: [['#012150', '심해'], ['#024395', '깊은 바다'], ['#46AEAF', '수면'], ['#64C2C1', '파도'], ['#84BBDA', '하늘'], ['#FFAF26', '햇빛'], ['#F87482', '산호'], ['#A27BBC', '노을'], ['#85316D', '심해 생물']],
+          posters: [['assets/work/sc/sc-wave.jpg', 'WAVE · Flow'], ['assets/work/sc/sc-depth.jpg', 'DEPTH · Deep Sea']] },
+        { num: '04', kind: 'image', name: '이미지, 실사의 위력', sub: 'Form of Silence', hot: [68, 67, 17, 27],
+          lead: '움직임 속의 정적',
+          text: '발레하는 손과 발에서 정적인 아름다움과 긴장감을 찾았습니다. Cormorant Garamond와 마루부리로 고전적인 분위기를 더하고, 기하 도형으로 균형을 잡았습니다.',
+          hero: 'assets/work/sc/im-hero.jpg', before: 'assets/work/sc/im-step1.jpg', after: 'assets/work/sc/im-step2.jpg',
+          posters: [['assets/work/sc/im-form.jpg', 'Form of Silence'], ['assets/work/sc/im-grace.jpg', 'Grace']] }
       ]
     },
     layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw' }

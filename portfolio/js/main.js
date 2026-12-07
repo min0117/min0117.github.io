@@ -141,44 +141,99 @@
     return `<div class="cs" style="--cs:${p.accent || 'var(--w-blue)'}">${p.caseStudy.map((s, k) => `<section class="cs-sec cs-s-${s.type}">${head(s, k)}${(body[s.type] || (() => ''))(s)}</section>`).join('')}</div>`;
   }
 
-  /* ---------- mini website viewer (project.site) ---------- */
-  function siteViewer(p) {
-    const s = p.site; if (!s) return '';
-    return `<section class="sv" style="--cs:${p.accent || 'var(--w-blue)'}">
-      <div class="sv-cover"><img src="${s.cover}" alt="${p.title} 목차">
-        ${s.chapters.map((c, k) => `<button type="button" class="sv-hot" data-sv-ch="${k}" style="left:${c.hot[0]}%;top:${c.hot[1]}%;width:${c.hot[2]}%;height:${c.hot[3]}%" aria-label="${c.num} ${c.name} 열기"></button>`).join('')}
-        <p class="sv-hint">번호를 눌러 챕터로 이동</p></div>
-      <nav class="sv-tabs" role="tablist">${s.chapters.map((c, k) => `<button type="button" role="tab" class="sv-tab" data-sv-ch="${k}" aria-selected="${!k}"><span>${c.num}</span><b>${c.name}</b><small>${c.sub}</small></button>`).join('')}</nav>
-      <p class="sv-text"></p>
-      <div class="sv-sub" role="tablist"></div>
-      <div class="sv-win"><div class="sv-bar"><i></i><i></i><i></i><span class="sv-url"></span></div>
-        <div class="sv-view" data-lenis-prevent tabindex="0"><img alt=""></div></div>
+  /* ---------- interactive mini-site (project.lab) ---------- */
+  const WEIGHTS = [[100, 'Thin'], [200, 'ExtraLight'], [300, 'Light'], [400, 'Regular'], [500, 'Medium'], [600, 'SemiBold'], [700, 'Bold'], [800, 'ExtraBold'], [900, 'Black']];
+  function labView(p) {
+    const L = p.lab; if (!L) return '';
+    const posters = c => `<div class="tl-posters n${c.posters.length}">${c.posters.map(([src, cap]) => `<button type="button" class="tl-poster" data-zoom="${src}" data-cap="${cap}"><img src="${src}" alt="${cap}" loading="lazy"><span>${cap}</span></button>`).join('')}</div>`;
+    const head = c => `<header class="tl-head"><span class="tl-num">${c.num}</span><div><p class="tl-sub">${c.name} · ${c.sub}</p><h3>${c.lead}</h3><p class="tl-text">${c.text}</p></div></header>`;
+    const body = {
+      type: c => `
+        <div class="tl-hero" style="font-family:${c.font}"><span class="tl-display">${c.display}</span>
+          <dl class="tl-facts">${c.facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl></div>
+        <p class="tl-label">Weight <small>마우스를 올려 굵기를 확인하세요</small></p>
+        <div class="tl-weights" style="font-family:${c.font}">${WEIGHTS.map(([w, n]) => `<span style="font-weight:${w}" data-w="${n} ${w}">${c.glyph}</span>`).join('')}</div>
+        <p class="tl-label">Type tester <small>문장을 고치고 슬라이더로 간격을 바꿔 보세요</small></p>
+        <div class="tl-tester" style="--ff:${c.font}">
+          <div class="tl-presets">${c.presets.map(([n, w, t, lh, s], i) => `<button type="button" data-p="${w},${t},${lh},${s}"${i ? '' : ' aria-pressed="true"'}>${n}</button>`).join('')}</div>
+          <p class="tl-sample" contenteditable="true" spellcheck="false">${c.sample}</p>
+          <div class="tl-ctrls">
+            <label>굵기<input type="range" data-k="w" min="100" max="900" step="100"><output></output></label>
+            <label>크기<input type="range" data-k="s" min="16" max="96" step="1"><output></output></label>
+            <label>자간<input type="range" data-k="t" min="-10" max="20" step="1"><output></output></label>
+            <label>행간<input type="range" data-k="lh" min="90" max="220" step="5"><output></output></label>
+          </div>
+        </div>
+        <p class="tl-label">Poster</p>${posters(c)}`,
+      color: c => `
+        <div class="tl-img"><img src="${c.hero}" alt="${c.name}" loading="lazy"></div>
+        <p class="tl-label">Palette <small>색을 누르면 HEX 코드가 복사돼요</small></p>
+        <div class="tl-palette">${c.palette.map(([hex, n]) => `<button type="button" style="--c:${hex}" data-hex="${hex}"><i></i><b>${n}</b><span>${hex}</span></button>`).join('')}</div>
+        <div class="tl-shape"><img src="${c.shape}" alt="자연 형태의 기하학적 변환" loading="lazy"><p><b>형태 발견</b>겹쳐지는 파도는 반원으로, 깊어지는 바다는 사각형 레이어로. 복잡한 곡선 대신 반복되는 패턴에 집중했습니다.</p></div>
+        <p class="tl-label">Poster</p>${posters(c)}`,
+      image: c => `
+        <div class="tl-img dark"><img src="${c.hero}" alt="${c.name}" loading="lazy"></div>
+        <p class="tl-label">Process <small>단계를 눌러 비교해 보세요</small></p>
+        <div class="tl-steps"><div class="tl-steps-nav"><button type="button" data-step="0" aria-pressed="true">1 · 색감 보정</button><button type="button" data-step="1">2 · 도형 추가</button></div>
+          <div class="tl-steps-img" data-on="0"><img src="${c.before}" alt="색감 보정" loading="lazy"><img src="${c.after}" alt="도형 추가" loading="lazy"></div></div>
+        <p class="tl-label">Poster</p>${posters(c)}`
+    };
+    return `<section class="tl" style="--cs:${p.accent || 'var(--w-blue)'}">
+      <div class="tl-cover"><img src="${L.cover}" alt="${p.title} 목차">
+        ${L.chapters.map((c, k) => `<button type="button" class="tl-hot" data-ch="${k}" style="left:${c.hot[0]}%;top:${c.hot[1]}%;width:${c.hot[2]}%;height:${c.hot[3]}%" aria-label="${c.num} ${c.name}"></button>`).join('')}</div>
+      <nav class="tl-nav" role="tablist">${L.chapters.map((c, k) => `<button type="button" role="tab" data-ch="${k}" aria-selected="${!k}"><span>${c.num}</span>${c.name}</button>`).join('')}</nav>
+      <div class="tl-stage">${L.chapters.map((c, k) => `<article class="tl-ch tl-${c.kind}" data-i="${k}"${k ? ' hidden' : ''}>${head(c)}${body[c.kind](c)}</article>`).join('')}</div>
     </section>`;
   }
-  function siteSetup(p) {
-    const root = $('.sv'); if (!root) return;
-    const s = p.site; let ch = 0;
-    const view = $('.sv-view', root), img = $('img', view), sub = $('.sv-sub', root);
-    const page = (k) => {
-      const pg = s.chapters[ch].pages[k];
-      img.src = pg[1]; img.alt = `${s.chapters[ch].name} — ${pg[0]}`; view.scrollTop = 0;
-      $('.sv-url', root).textContent = `${s.url}/${s.chapters[ch].num}${s.chapters[ch].pages.length > 1 ? '-' + (k + 1) : ''}`;
-      $$('button', sub).forEach((b, i) => b.setAttribute('aria-selected', i === k));
-    };
-    const chapter = (k, jump) => {
-      ch = k; const c = s.chapters[k];
-      $$('.sv-tab', root).forEach((b, i) => b.setAttribute('aria-selected', i === k));
-      $('.sv-text', root).textContent = c.text;
-      sub.innerHTML = c.pages.length > 1 ? c.pages.map((pg, i) => `<button type="button" role="tab" data-sv-pg="${i}">${i + 1}. ${pg[0]}</button>`).join('') : '';
-      page(0);
-      if (jump) scrollToAnchor('.sv-tabs');
+  function labSetup() {
+    const root = $('.tl'); if (!root) return;
+    const chs = $$('.tl-ch', root);
+    const go = (k, jump) => {
+      $$('.tl-nav button', root).forEach((b, i) => b.setAttribute('aria-selected', i === k));
+      chs.forEach((c, i) => { c.hidden = i !== k; });
+      const c = chs[k]; c.classList.remove('in'); void c.offsetWidth; c.classList.add('in');
+      if (jump) scrollToAnchor('.tl-nav');
+      window.ScrollTrigger && ScrollTrigger.refresh();
     };
     root.addEventListener('click', e => {
-      const c = e.target.closest('[data-sv-ch]'); if (c) return chapter(+c.dataset.svCh, c.classList.contains('sv-hot'));
-      const g = e.target.closest('[data-sv-pg]'); if (g) page(+g.dataset.svPg);
+      const t = e.target.closest('[data-ch]'); if (t) return go(+t.dataset.ch, true);
+      const z = e.target.closest('[data-zoom]'); if (z) return zoom(z.dataset.zoom, z.dataset.cap);
+      const h = e.target.closest('[data-hex]');
+      if (h) { const done = () => { h.classList.add('copied'); setTimeout(() => h.classList.remove('copied'), 1200); };
+        try { navigator.clipboard.writeText(h.dataset.hex).then(done, done); } catch (_) { done(); } }
     });
-    s.chapters.forEach(c => c.pages.forEach(pg => { const i = new Image(); i.src = pg[1]; }));
-    chapter(0);
+    // type testers
+    $$('.tl-tester', root).forEach(t => {
+      const s = $('.tl-sample', t), ins = $$('input', t), st = {};
+      const fmt = { w: v => WEIGHTS.find(x => x[0] == v)[1], s: v => v + 'px', t: v => (v > 0 ? '+' : '') + v + '%', lh: v => v + '%' };
+      const apply = () => { s.style.fontWeight = st.w; s.style.fontSize = `clamp(14px, ${st.s / 19.2}vw, ${st.s}px)`; s.style.letterSpacing = st.t / 100 + 'em'; s.style.lineHeight = st.lh / 100;
+        ins.forEach(i => { i.value = st[i.dataset.k]; i.nextElementSibling.textContent = fmt[i.dataset.k](st[i.dataset.k]); }); };
+      const preset = b => { const [w, tr, lh, sz] = b.dataset.p.split(',').map(Number); Object.assign(st, { w, t: tr, lh, s: sz });
+        $$('.tl-presets button', t).forEach(x => x.setAttribute('aria-pressed', x === b)); apply(); };
+      ins.forEach(i => i.addEventListener('input', () => { st[i.dataset.k] = +i.value; $$('.tl-presets button', t).forEach(x => x.setAttribute('aria-pressed', false)); apply(); }));
+      $$('.tl-presets button', t).forEach(b => b.addEventListener('click', () => preset(b)));
+      preset($('.tl-presets button', t));
+    });
+    // weight strip readout
+    $$('.tl-weights', root).forEach(w => { const out = document.createElement('em'); w.appendChild(out);
+      w.addEventListener('mouseover', e => { const sp = e.target.closest('span'); if (sp) out.textContent = sp.dataset.w; });
+      w.addEventListener('mouseleave', () => { out.textContent = ''; }); });
+    // process steps
+    $$('.tl-steps', root).forEach(s => { const box = $('.tl-steps-img', s); let t;
+      const set = k => { box.dataset.on = k; $$('[data-step]', s).forEach(b => b.setAttribute('aria-pressed', b.dataset.step == k)); };
+      $$('[data-step]', s).forEach(b => b.addEventListener('click', () => { clearInterval(t); set(b.dataset.step); }));
+      t = setInterval(() => { if (!s.isConnected) return clearInterval(t); set(box.dataset.on == 0 ? 1 : 0); }, 2600); });
+  }
+  function zoom(src, cap) {
+    let lb = $('#tlZoom');
+    if (!lb) { lb = document.createElement('div'); lb.id = 'tlZoom'; lb.className = 'tl-zoom'; lb.hidden = true;
+      lb.innerHTML = '<button type="button" aria-label="닫기">×</button><figure><img alt=""><figcaption></figcaption></figure>';
+      document.body.appendChild(lb);
+      const close = () => { lb.classList.remove('on'); setTimeout(() => { lb.hidden = true; }, 300); lenis && lenis.start && lenis.start(); };
+      lb.addEventListener('click', e => { if (e.target === lb || e.target.tagName === 'BUTTON') close(); });
+      document.addEventListener('keydown', e => { if (e.key === 'Escape' && !lb.hidden) close(); }); }
+    $('img', lb).src = src; $('img', lb).alt = cap; $('figcaption', lb).textContent = cap;
+    lb.hidden = false; requestAnimationFrame(() => lb.classList.add('on')); lenis && lenis.stop && lenis.stop();
   }
 
   function renderProject(id) {
@@ -215,12 +270,12 @@
               <figcaption><span class="p-screen-num">${pad(k + 1)}</span><b>${s.title}</b><span>${s.text}</span></figcaption>
             </figure>`).join('')}</div>
           </section>` : ''}
-          ${siteViewer(p)}
+          ${labView(p)}
           ${caseStudy(p)}
         </div>
       </section>`;
     document.title = `${p.title} — 박민서 Work`;
-    siteSetup(p);
+    labSetup();
   }
 
   /* ---------- 3. router + page transition ---------- */
