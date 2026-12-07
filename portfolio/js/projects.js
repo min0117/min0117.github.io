@@ -53,7 +53,8 @@ window.PROJECTS = [
       { type: 'concept', label: 'Design Concept', title: 'Flow like emotion', text: '감정처럼 흐르고, 유리처럼 투명하게. 그라데이션과 유리 질감으로 마음이 움직이는 순간을 표현했습니다.',
         keywords: [['Flexible', '감정에 따라 바뀌는 농도와 색'], ['Soft', '둥근 모서리와 낮은 대비'], ['Connected', '카드가 하나의 흐름으로']] },
       { type: 'gallery', label: 'Core Feature', title: '워치 알림에서 시작하는 감정 확인',
-        text: '생체 신호가 평소와 다르면 워치가 먼저 묻고, 감정과 상황·충동을 고르면 맞춤 케어 3가지를 제안합니다.', imgs: ['assets/work/emora/core.mp4'] }
+        text: '생체 신호가 평소와 다르면 워치가 먼저 묻고, 감정과 상황·충동을 고르면 맞춤 케어 3가지를 제안합니다.', imgs: ['assets/work/emora/core.mp4'] },
+      { type: 'outro', label: 'Takeaway', learned: '감정을 ‘기록’이 아니라 ‘행동 전의 틈’으로 다루면서, 기능보다 개입하는 타이밍이 경험을 결정한다는 걸 배웠습니다.', next: '실제 워치 사용 테스트로 알림 빈도와 문구가 부담 없이 받아들여지는지 검증해 보고 싶습니다.' }
     ],
    // optional: shows a "Visit website" link on the project page
     layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw' }
@@ -85,11 +86,12 @@ window.PROJECTS = [
         text: '레터링 위에 떠오른 별은 평범함에 섞이지 않는 ‘나’를 상징합니다. 남들과 같지 않다는 건 결국 특‘별’하다는 뜻이니까요.',
         items: [
           { img: 'assets/work/funkita/star.svg', title: '8 Points', text: '정해진 방향 없이 사방으로 뻗는 8개의 꼭짓점 — 각자의 방식으로 자유롭게 수영하는 에너지.' },
-          { img: 'assets/work/funkita/star.svg', title: 'Yellow on Blue', text: '청량한 블루 위에서 가장 먼저 눈에 띄는 옐로 — 배경에 묻히지 않는 개성.' },
-          { img: 'assets/work/funkita/star.svg', title: 'Stand Alone', text: '레터링 없이 별 하나만으로도 캠페인이 떠오르도록, 굿즈·SNS에서 단독 심볼로 활용합니다.' }
+          { img: 'assets/work/funkita/star.svg', tone: 'blue', title: 'Yellow on Blue', text: '청량한 블루 위에서 가장 먼저 눈에 띄는 옐로 — 배경에 묻히지 않는 개성.' },
+          { img: 'assets/work/funkita/star.svg', tone: 'solo', title: 'Stand Alone', text: '레터링 없이 별 하나만으로도 캠페인이 떠오르도록, 굿즈·SNS에서 단독 심볼로 활용합니다.' }
         ] },
       { type: 'gallery', label: 'Poster', title: '로우 앵글과 과감한 포즈로 개성을 강조', cols: 3, imgs: ['assets/work/funkita/poster-01.jpg', 'assets/work/funkita/poster-03.jpg', 'assets/work/funkita/poster-02.jpg'] },
-      { type: 'gallery', label: 'Instagram', title: '피드 9장과 스토리 3편', cols: 4, imgs: ['assets/work/funkita/feed-mockup.jpg', 'assets/work/funkita/story-01.mp4', 'assets/work/funkita/story-02.mp4', 'assets/work/funkita/story-03.mp4'] }
+      { type: 'gallery', label: 'Instagram', title: '피드 9장과 스토리 3편', cols: 4, imgs: ['assets/work/funkita/feed-mockup.jpg', 'assets/work/funkita/story-01.mp4', 'assets/work/funkita/story-02.mp4', 'assets/work/funkita/story-03.mp4'] },
+      { type: 'outro', label: 'Takeaway', learned: '하나의 메시지를 로고·포스터·SNS·공간으로 확장하며, 캠페인은 결국 일관된 톤을 지키는 일이라는 걸 체감했습니다.', next: '모션과 숏폼 콘텐츠를 더 발전시켜, 정적인 그래픽보다 움직임으로 브랜드 에너지를 전달해 보고 싶습니다.' }
     ],
 
     layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw' }
@@ -139,7 +141,8 @@ window.PROJECTS = [
           { img: 'assets/work/yanolja/sol-ticket.webp', tag: '티켓', points: [['광고 중심 구조 축소', '배너 크기를 줄이고 탐색 흐름을 강화했습니다.']] },
           { img: 'assets/work/yanolja/sol-leisure.webp', tag: '국내레저', points: [['경험 중심 콘텐츠', '상품 나열보다 경험과 추천 흐름 중심으로 바꿨습니다.']] },
           { img: 'assets/work/yanolja/sol-traffic.webp', tag: '교통', points: [['교통 경험 중심 구조', '할인 배너보다 이동 탐색이 먼저 보이도록 했습니다.']] }
-        ] }
+        ] },
+      { type: 'outro', label: 'Takeaway', learned: '기존 서비스를 분석해 광고와 정보의 우선순위를 다시 세우며, 리디자인은 ‘더하기’보다 ‘덜어내기’에 가깝다는 걸 배웠습니다.', next: '실제 사용자 테스트로 탐색 시간이 얼마나 줄었는지 수치로 확인해 보고 싶습니다.' }
     ],
     layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw' }
   },
@@ -186,7 +189,8 @@ window.PROJECTS = [
           { img: 'assets/work/retone/b2.png', title: '불필요한 소비 절감', text: '필요한 제품만 구매해 합리적으로 소비합니다.' },
           { img: 'assets/work/retone/b3.png', title: '화장품 재순환', text: '쓰지 않는 화장품을 필요한 사람에게 연결합니다.' },
           { img: 'assets/work/retone/b4.png', title: '중고 거래 신뢰 향상', text: '상태와 거래 정보를 확인하며 안심하고 거래합니다.' }
-        ] }
+        ] },
+      { type: 'outro', label: 'Takeaway', learned: '퍼스널 컬러라는 기준 하나로 탐색과 거래를 연결하며, 서비스의 핵심 기준이 명확할수록 화면이 단순해진다는 걸 느꼈습니다.', next: '거래 신뢰를 높이기 위한 검수·후기 흐름을 더 구체적으로 설계해 보고 싶습니다.' }
     ],
     layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw' }
   },
@@ -237,6 +241,9 @@ window.PROJECTS = [
           posters: [['assets/work/sc/im-form.jpg', 'Form of Silence'], ['assets/work/sc/im-grace.jpg', 'Grace']] }
       ]
     },
+    caseStudy: [
+      { type: 'outro', label: 'Takeaway', learned: '서체·형태·색·이미지를 하나씩 분석하고 포스터로 옮기며, 감각보다 근거를 가지고 시각 요소를 고르는 습관이 생겼습니다.', next: '분석한 원칙을 브랜드나 UI 작업에도 적용해, 하나의 시각 언어로 이어지는 작업을 해 보고 싶습니다.' }
+    ],
     layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw' }
   }
 ];
