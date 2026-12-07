@@ -166,7 +166,7 @@ window.PROJECTS = [
     category: 'Visual Communication',
     year: '2026',
     summary: '서체 · 형태 · 색 · 이미지, 네 챕터로 풀어낸 시각 언어 실험',
-    cover: 'assets/work/shape-color-thumb.mp4',   // animated (poster: shape-color-thumb.jpg)
+    cover: 'assets/work/shape-color-thumb.jpg',
     images: [],
     roles: ['Visual Communication', 'Typography', 'Poster'],
     description: [
