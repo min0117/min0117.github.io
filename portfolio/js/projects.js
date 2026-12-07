@@ -9,6 +9,7 @@
      cover   – the image shown on the WORK page (.mp4 / .webm plays as a muted loop;
                put a .jpg with the same name next to it as the still frame)
      hover   – (optional) image that fades in when the WORK card is hovered
+     summary – one short line shown under the thumbnail on the WORK page
      images  – the images on the project page, top to bottom.
                Put two paths in [ ] to show them side by side.
      Put your files in assets/ and change the paths below.
@@ -33,8 +34,9 @@ window.PROJECTS = [
     title: 'Emora',
     category: 'UI/UX Design',
     year: '2026',
-    cover: 'assets/work/emora-hover.jpg',
-    hover: 'assets/work/emora-cover.png',   // optional: image shown when the WORK card is hovered
+    summary: '감정 변화를 기록하고 스스로 돌보도록 돕는 감정 관리 앱',
+    cover: 'assets/work/emora-logo.jpg',
+    hover: 'assets/work/emora-mockup-43.jpg',   // optional: image shown when the WORK card is hovered
     images: ['assets/work/emora-mockup.jpg'],
     roles: ['UI/UX Design', 'Graduation Project'],
     description: ['일상 속 감정 변화와 충동적 행동에 주목하여, 사용자가 자신의 감정을 이해하고 능동적으로 관리할 수 있도록 설계했습니다.'],
@@ -46,6 +48,7 @@ window.PROJECTS = [
     title: 'FUNKITA Campaign',
     category: 'Branding',
     year: '2026',
+    summary: '‘TOO BOLD TO BLEND IN.’ 대담한 개성을 보여주는 수영복 브랜드 캠페인',
     cover: 'assets/work/funkita-cover.mp4',   // video thumbnail (poster: funkita-cover.jpg)
     images: ['assets/work/funkita-campaign.jpg'],
     roles: ['Branding', 'Campaign Design'],
@@ -61,15 +64,21 @@ window.PROJECTS = [
     title: 'Yanolja Redesign',
     category: 'UI/UX Design',
     year: '2025',
-    cover: 'assets/ux-cover.jpg',
-    images: [
-      'assets/ux-cover.jpg',
-      ['assets/ux-home.webp', 'assets/ux-ticket.webp']
-    ],
+    summary: '복잡한 여행 앱을 필요한 정보부터 보이도록 다시 정리한 리디자인',
+    cover: 'assets/work/yanolja-cover.jpg',
+    images: ['assets/work/yanolja-cover.jpg', 'assets/work/yanolja/icons.webp'],
     roles: ['UI/UX Design', 'Redesign'],
     description: [
       '야놀자 앱의 복잡한 정보 구조를 분석하고, 사용자가 필요한 정보를 빠르게 찾을 수 있도록 화면의 우선순위와 구성을 재정리했습니다.',
       '블루 톤과 여행 오브제를 활용해 직관적이고 일관된 사용자 경험을 구성한 UI/UX 리디자인 작업입니다.'
+    ],
+    accent: '#2F6BEA',
+    screensLead: '자주 쓰는 기능이 먼저 보이도록, 화면마다 정보의 순서를 다시 세웠습니다.',
+    screens: [
+      { img: 'assets/work/yanolja/s01.webp', title: '홈', text: '숙소·교통·레저를 아이콘 하나로 바로 찾도록 첫 화면을 정리했습니다.' },
+      { img: 'assets/work/yanolja/s02.webp', title: '티켓', text: '공연과 전시를 장르별로 나눠 원하는 표를 빠르게 고를 수 있습니다.' },
+      { img: 'assets/work/yanolja/s03.webp', title: '국내레저', text: '인기 장소와 취향별 레저를 나눠 둘러보는 흐름을 만들었습니다.' },
+      { img: 'assets/work/yanolja/s04.webp', title: '교통', text: '출발지와 도착지를 티켓처럼 보여주고 수단별 가격을 비교합니다.' }
     ],
     layout: { col: '3 / 13', ratio: '16 / 9', offset: '0vw' }
   },
@@ -78,6 +87,7 @@ window.PROJECTS = [
     title: 'Retone',
     category: 'UI/UX Design',
     year: '2026',
+    summary: '퍼스널 컬러로 잘 맞는 제품을 연결하는 중고 화장품 거래 앱',
     cover: 'assets/work/retone-cover.jpg',
     images: ['assets/work/retone-cover.jpg'],
     roles: ['UI/UX Design', 'App Design'],
@@ -95,23 +105,29 @@ window.PROJECTS = [
       { img: 'assets/work/retone/s05.jpg', title: '판매자 채팅', text: '구매 전 궁금한 점을 판매자에게 바로 묻고 거래를 이어갑니다.' },
       { img: 'assets/work/retone/s11.jpg', title: '톤 태그 등록', text: '판매할 때 어울리는 톤을 함께 지정해 맞는 구매자에게 닿게 합니다.' }
     ],
-    layout: { col: '1 / 7', ratio: '2 / 1', offset: '0vw' }
+    layout: { col: '1 / 7', ratio: '16 / 9', offset: '0vw' }
   },
   {
     id: 'shape-color',
     title: 'Shape & Color',
     category: 'Visual Communication',
     year: '2025',
-    cover: 'assets/vc-thumb.jpg',
-    images: [
-      ['assets/vc-wave.jpg', 'assets/vc-depth.jpg'],
-      ['assets/vc-bon.jpg', 'assets/vc-force.jpg']
-    ],
+    summary: '기본 형태와 색의 반복으로 구조를 만든 포스터 시리즈',
+    cover: 'assets/work/shape-color-cover.jpg',
+    images: ['assets/work/shape-color-cover.jpg'],
     roles: ['Visual Communication', 'Poster'],
     description: [
       '형태와 색의 관계를 탐구하고, 단순한 조형 요소를 반복·분할하며 화면 안에서 새로운 구조를 만든 포스터 작업입니다.',
       '기본 형태를 반복·분할·배치하며 화면의 균형과 리듬을 조절했고, 색의 대비와 조화를 통해 시각적 흐름을 구성했습니다.'
     ],
-    layout: { col: '7 / 13', ratio: '2 / 1', offset: '12vw' }
+    accent: '#1f5df2',
+    screensLead: '같은 원리, 다른 표정. 기본 형태를 반복하고 나누어 만든 네 장의 포스터입니다.',
+    screens: [
+      { img: 'assets/vc-wave.jpg', title: 'WAVE', text: '반원을 겹쳐 쌓아 파도의 흐름과 리듬을 표현했습니다.' },
+      { img: 'assets/vc-depth.jpg', title: 'DEPTH', text: '사각 분할과 색의 명도로 깊어지는 바다를 나타냈습니다.' },
+      { img: 'assets/vc-bon.jpg', title: '本', text: '종이를 겹친 획으로 ‘기본이 구조를 만든다’를 형태로 보여줍니다.' },
+      { img: 'assets/vc-force.jpg', title: 'FORCE', text: '단단한 금속 글자와 휘어지는 문장으로 힘의 방향을 표현했습니다.' }
+    ],
+    layout: { col: '7 / 13', ratio: '16 / 9', offset: '10vw' }
   }
 ];
