@@ -412,8 +412,8 @@ a:hover .link-line::after,a:focus-visible .link-line::after{transform:scaleX(1);
 .cs-flow img{width:100%;height:auto;display:block;margin-bottom:.8vw;filter:drop-shadow(0 .5vw .8vw rgba(150,40,60,.1))}
 .cs-flow li:not(:last-child)::after{content:"→";position:absolute;right:-1vw;top:9vw;color:var(--cs);font-size:.9vw}
 .cs-step{font-size:.7vw;font-weight:600;letter-spacing:.06em;color:var(--cs)}
-.cs-bens{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2vw}
-.cs-ben{background:#fdf3f4;border-radius:1vw;padding:1.6vw;display:flex;flex-direction:column;gap:.4vw;font-size:.82vw;line-height:1.55;color:#555}
+.cs-bens{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:1.2vw}
+.cs-ben{background:color-mix(in srgb,var(--cs) 7%,#fff);border-radius:1vw;padding:1.6vw;display:flex;flex-direction:column;gap:.4vw;font-size:.82vw;line-height:1.55;color:#555}
 .cs-ben img{width:70%;height:auto;align-self:center;margin-bottom:1vw;mix-blend-mode:multiply}
 .cs-ben b{font-size:1vw;color:var(--cs);font-weight:600}
 @media (max-width:768px){
