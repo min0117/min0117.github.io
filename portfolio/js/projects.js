@@ -154,7 +154,7 @@ window.PROJECTS = [
     summary: '퍼스널 컬러로 잘 맞는 제품을 연결하는 중고 화장품 거래 앱',
     cover: 'assets/work/retone-thumb.jpg',
     images: ['assets/work/retone-cover.jpg'],
-    roles: ['UI/UX Design', 'App Design'],
+    roles: ['Team Project — 담당', '앱 UI/UX 디자인', '앱 프로토타입 제작', '소개 웹페이지 제작'],
     description: [
       '자신의 피부 톤과 맞지 않아 사용하지 않는 화장품이 버려지는 문제에 주목하여, 퍼스널 컬러 기반의 중고 화장품 거래 플랫폼을 기획했습니다.',
       '맞춤형 제품 탐색과 상세 정보, 판매자 채팅 등의 거래 기능을 설계하여 사용자에게는 효율적인 소비 경험을 제공하고, 화장품의 지속 가능한 재사용을 유도하는 UI/UX 디자인 작업입니다.'
