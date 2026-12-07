@@ -150,9 +150,10 @@ body:has(.page-work.is-active),body:has(.page-project.is-active){background:var(
 /* ---------- WORK hero ---------- */
 .work-hero{padding:2.5vw 2.5vw 6vw}
 .work-title-wrap{display:flex;justify-content:center;padding:7vw 0 9vw}
-.work-title{display:flex;align-items:center;gap:1.8vw;margin:0;font:600 15.5vw/.86 var(--f-display);letter-spacing:-.05em}
+.work-title{display:flex;align-items:center;gap:1.8vw;margin:0;font:600 15.5vw/.86 var(--f-display);letter-spacing:-.025em}
+.work-title .line{padding-right:.04em}
 .work-title .line{padding-bottom:.08em}
-.work-count{align-self:flex-start;font:500 1.55vw/1 var(--f-sans);letter-spacing:0;margin-top:.9vw}
+.work-count{align-self:flex-start;padding:0 .3em .1em 0;font:500 1.55vw/1 var(--f-sans);letter-spacing:0;margin-top:.9vw}
 
 /* info row: line on top, [ Work ] left, text right (reference .infos-box) */
 .infos{position:relative;display:grid;grid-template-columns:1fr 1fr;align-items:start;padding-top:2.5vw}
