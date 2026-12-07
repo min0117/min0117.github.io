@@ -167,44 +167,32 @@ window.PROJECTS = [
     year: '2026',
     summary: '기본 형태와 색의 반복으로 구조를 만든 포스터 시리즈',
     cover: 'assets/work/shape-color-thumb.jpg',
-    images: ['assets/work/sc/cover.jpg'],
+    images: [],
     roles: ['Visual Communication', 'Typography', 'Poster'],
     description: [
       '서체 분석부터 형태, 색, 이미지까지 시각 언어의 기본 요소를 하나씩 다룬 네 개의 작업입니다.',
       '각 챕터마다 요소를 분석하고, 그 결과를 포스터로 완성했습니다.'
     ],
     accent: '#1F7BFF',
-    caseStudy: [
-      { type: 'chapter', label: '본고딕 · Noto Sans KR', title: '균형 잡힌 가독성',
-        text: '획 굵기 대비가 거의 없는 균일한 스트로크와 단순한 구조를 분석하고, 자간·행간·크기·굵기가 정보의 위계를 어떻게 바꾸는지 실험했습니다.',
-        blocks: [
-          { label: 'Specimen', imgs: ['assets/work/sc/ko-glyphs.jpg', 'assets/work/sc/ko-family.jpg'], cols: 2 },
-          { label: 'Poster', imgs: ['assets/work/sc/ko-poster1.jpg', 'assets/work/sc/ko-poster2.jpg'], cols: 2 },
-          { label: '크기와 무게의 타이포그래피', imgs: ['assets/work/sc/ko-poster3.jpg'] }
-        ] },
-      { type: 'chapter', label: 'Montserrat', title: '기하학적 구조',
-        text: '원과 직선으로 이루어진 Geometric Sans의 특징을 Helvetica와 비교하고, 간격과 굵기에 따라 달라지는 리듬을 포스터로 표현했습니다.',
-        blocks: [
-          { label: 'Specimen', imgs: ['assets/work/sc/en-hero.jpg', 'assets/work/sc/en-compare.jpg'], cols: 2 },
-          { label: 'Poster', imgs: ['assets/work/sc/en-poster1.jpg', 'assets/work/sc/en-poster2.jpg'], cols: 2 },
-          { label: 'Size · Weight · Texture', imgs: ['assets/work/sc/en-poster3.jpg'] }
-        ] },
-      { type: 'chapter', label: '형태와 컬러풀 배색', title: '바다의 움직임과 고요함',
-        text: '파도의 곡선은 반원으로, 심해의 깊이는 사각형 레이어로 단순화했습니다. 바다에서 뽑은 블루 계열에 핑크·옐로 포인트를 더해 리듬을 만들었습니다.',
-        blocks: [
-          { imgs: ['assets/work/sc/sc-hero.jpg'] },
-          { label: 'Shape · Color', imgs: ['assets/work/sc/sc-shape.jpg', 'assets/work/sc/sc-palette.jpg'], cols: 2 },
-          { label: '형태 발견 요소', imgs: ['assets/work/sc/sc-elements.jpg'] },
-          { label: 'Poster', imgs: ['assets/work/sc/sc-posters.jpg'] }
-        ] },
-      { type: 'chapter', label: '이미지, 실사의 위력', title: 'Form of Silence',
-        text: '발레하는 손과 발에서 정적인 아름다움과 긴장감을 찾았습니다. Cormorant Garamond와 마루부리로 고전적인 분위기를 더하고, 기하 도형으로 균형을 잡았습니다.',
-        blocks: [
-          { imgs: ['assets/work/sc/im-hero.jpg'], dark: true },
-          { label: 'Process', imgs: ['assets/work/sc/im-step1.jpg', 'assets/work/sc/im-step2.jpg'], cols: 2, dark: true },
-          { label: 'Poster', imgs: ['assets/work/sc/im-posters.jpg'], dark: true }
-        ] }
-    ],
+    // shown as a small website: cover = table of contents, each chapter = full pages viewed in a browser window
+    site: {
+      cover: 'assets/work/sc/cover.jpg',
+      url: 'shape-and-color.web',
+      chapters: [
+        { num: '01', name: '본고딕', sub: 'Noto Sans KR', hot: [17, 11, 31, 54],
+          text: '균일한 획과 단순한 구조의 한글 산세리프를 분석하고, 자간·행간·크기·굵기가 위계를 바꾸는 방식을 실험했습니다.',
+          pages: [['서체 분석', 'assets/work/sc/p1-1.webp'], ['자간 · 행간', 'assets/work/sc/p1-2.webp'], ['크기 · 무게', 'assets/work/sc/p1-3.webp']] },
+        { num: '02', name: 'Montserrat', sub: 'Geometric Sans', hot: [65, 11, 23, 20],
+          text: '원과 직선으로 이루어진 Geometric Sans를 Helvetica와 비교하고, 간격과 굵기에 따른 리듬을 포스터로 표현했습니다.',
+          pages: [['서체 분석', 'assets/work/sc/p2-1.webp'], ['자간 · 행간', 'assets/work/sc/p2-2.webp'], ['크기 · 무게', 'assets/work/sc/p2-3.webp']] },
+        { num: '03', name: '형태와 컬러풀', sub: 'Shape and Color', hot: [16, 68, 16, 25],
+          text: '파도는 반원, 심해는 사각형 레이어로 단순화하고 바다에서 뽑은 색으로 WAVE / DEPTH 포스터를 완성했습니다.',
+          pages: [['형태와 배색', 'assets/work/sc/p3-1.webp']] },
+        { num: '04', name: '이미지, 실사의 위력', sub: 'Form of Silence', hot: [68, 67, 17, 27],
+          text: '발레하는 손과 발에서 정적인 긴장감을 찾아, 세리프 서체와 기하 도형으로 FORM OF SILENCE / GRACE 포스터를 만들었습니다.',
+          pages: [['이미지와 포스터', 'assets/work/sc/p4-1.webp']] }
+      ]
+    },
     layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw' }
   }
 ];

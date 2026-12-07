@@ -141,6 +141,46 @@
     return `<div class="cs" style="--cs:${p.accent || 'var(--w-blue)'}">${p.caseStudy.map((s, k) => `<section class="cs-sec cs-s-${s.type}">${head(s, k)}${(body[s.type] || (() => ''))(s)}</section>`).join('')}</div>`;
   }
 
+  /* ---------- mini website viewer (project.site) ---------- */
+  function siteViewer(p) {
+    const s = p.site; if (!s) return '';
+    return `<section class="sv" style="--cs:${p.accent || 'var(--w-blue)'}">
+      <div class="sv-cover"><img src="${s.cover}" alt="${p.title} 목차">
+        ${s.chapters.map((c, k) => `<button type="button" class="sv-hot" data-sv-ch="${k}" style="left:${c.hot[0]}%;top:${c.hot[1]}%;width:${c.hot[2]}%;height:${c.hot[3]}%" aria-label="${c.num} ${c.name} 열기"></button>`).join('')}
+        <p class="sv-hint">번호를 눌러 챕터로 이동</p></div>
+      <nav class="sv-tabs" role="tablist">${s.chapters.map((c, k) => `<button type="button" role="tab" class="sv-tab" data-sv-ch="${k}" aria-selected="${!k}"><span>${c.num}</span><b>${c.name}</b><small>${c.sub}</small></button>`).join('')}</nav>
+      <p class="sv-text"></p>
+      <div class="sv-sub" role="tablist"></div>
+      <div class="sv-win"><div class="sv-bar"><i></i><i></i><i></i><span class="sv-url"></span></div>
+        <div class="sv-view" data-lenis-prevent tabindex="0"><img alt=""></div></div>
+    </section>`;
+  }
+  function siteSetup(p) {
+    const root = $('.sv'); if (!root) return;
+    const s = p.site; let ch = 0;
+    const view = $('.sv-view', root), img = $('img', view), sub = $('.sv-sub', root);
+    const page = (k) => {
+      const pg = s.chapters[ch].pages[k];
+      img.src = pg[1]; img.alt = `${s.chapters[ch].name} — ${pg[0]}`; view.scrollTop = 0;
+      $('.sv-url', root).textContent = `${s.url}/${s.chapters[ch].num}${s.chapters[ch].pages.length > 1 ? '-' + (k + 1) : ''}`;
+      $$('button', sub).forEach((b, i) => b.setAttribute('aria-selected', i === k));
+    };
+    const chapter = (k, jump) => {
+      ch = k; const c = s.chapters[k];
+      $$('.sv-tab', root).forEach((b, i) => b.setAttribute('aria-selected', i === k));
+      $('.sv-text', root).textContent = c.text;
+      sub.innerHTML = c.pages.length > 1 ? c.pages.map((pg, i) => `<button type="button" role="tab" data-sv-pg="${i}">${i + 1}. ${pg[0]}</button>`).join('') : '';
+      page(0);
+      if (jump) scrollToAnchor('.sv-tabs');
+    };
+    root.addEventListener('click', e => {
+      const c = e.target.closest('[data-sv-ch]'); if (c) return chapter(+c.dataset.svCh, c.classList.contains('sv-hot'));
+      const g = e.target.closest('[data-sv-pg]'); if (g) page(+g.dataset.svPg);
+    });
+    s.chapters.forEach(c => c.pages.forEach(pg => { const i = new Image(); i.src = pg[1]; }));
+    chapter(0);
+  }
+
   function renderProject(id) {
     const i = PROJECTS.findIndex(p => p.id === id), p = PROJECTS[i];
     const next = PROJECTS[(i + 1) % PROJECTS.length];
@@ -175,10 +215,12 @@
               <figcaption><span class="p-screen-num">${pad(k + 1)}</span><b>${s.title}</b><span>${s.text}</span></figcaption>
             </figure>`).join('')}</div>
           </section>` : ''}
+          ${siteViewer(p)}
           ${caseStudy(p)}
         </div>
       </section>`;
     document.title = `${p.title} — 박민서 Work`;
+    siteSetup(p);
   }
 
   /* ---------- 3. router + page transition ---------- */
