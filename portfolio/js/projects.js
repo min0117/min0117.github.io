@@ -64,7 +64,8 @@ window.PROJECTS = [
         text: '생체 신호가 평소와 다르면 워치가 먼저 묻고, 감정과 상황·충동을 고르면 맞춤 케어 3가지를 제안합니다.', imgs: ['assets/work/emora/core.mp4'] },
       { type: 'features', label: 'App Screens', title: '기록하고, 돌아보고, 나누는 앱',
         items: [
-          { tag: '홈', title: '오늘의 감정 흐름', text: '감정에 따라 색과 형태가 바뀌는 그라데이션으로 지금 내 마음 상태를 한눈에 보여줍니다.', imgs: ['assets/work/emora-mockup-43.jpg'] },
+          { tag: '홈', title: '오늘의 감정 흐름', text: '감정에 따라 색과 형태가 바뀌는 그라데이션으로 지금 내 마음 상태를 한눈에 보여줍니다.', imgs: ['assets/work/emora/home-rainbow.jpg', 'assets/work/emora/home-green.jpg'] },
+          { tag: '케어', title: '1분 회복 행동', text: '충동 대신 스트레칭 같은 짧은 회복 행동을 제안하고, 타이머로 함께 실천합니다.', imgs: ['assets/work/emora/care.jpg', 'assets/work/emora/timer.jpg'] },
           { tag: '아카이브', title: '일간 · 주간 감정 리포트', text: '시간대별 감정과 주요 감정 비율을 정리하고, 어떤 케어가 도움이 됐는지 돌아봅니다.', imgs: ['assets/work/emora/archive.mp4'] },
           { tag: '서클', title: '감정을 나누는 서클', text: '가까운 사람과 오늘의 감정 카드를 공유하며 서로의 마음을 살핍니다.', imgs: ['assets/work/emora/circle.mp4'] }
         ] },
