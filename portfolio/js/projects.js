@@ -20,10 +20,11 @@
    ▸ LINK (optional)
      live    – a website address; the project page then shows "Visit website ↗"
 
-   ▸ LAYOUT on the WORK page (desktop; phones always use one column, 4:3)
+   ▸ LAYOUT on the WORK page (all cards now share one size: one per row, 16:9)
      col     – which of the 12 columns it spans, e.g. '1 / 8' (start / end)
      ratio   – image shape, e.g. '4 / 3', '4 / 5', '16 / 9'
      offset  – extra space above it, e.g. '14vw' to push it down
+     fit     – 'contain' shows the whole image (with bg colour behind) instead of cropping
      Leave layout out and a default is used.
 
    ※ year, and the descriptions marked "예시", are placeholders — replace them.
@@ -41,7 +42,7 @@ window.PROJECTS = [
     roles: ['UI/UX Design', 'Graduation Project'],
     description: ['일상 속 감정 변화와 충동적 행동에 주목하여, 사용자가 자신의 감정을 이해하고 능동적으로 관리할 수 있도록 설계했습니다.'],
     live: 'https://emora2026.github.io/emora___________2026/',   // optional: shows a "Visit website" link on the project page
-    layout: { col: '1 / 8', ratio: '4 / 3', offset: '0vw' }
+    layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw' }
   },
   {
     id: 'funkita',
@@ -57,7 +58,7 @@ window.PROJECTS = [
       '‘TOO BOLD TO BLEND IN.’을 중심으로 강렬한 색채와 역동적인 그래픽을 활용해 브랜드의 시각적 정체성을 강화하고, 이를 SNS 콘텐츠와 공간, 다양한 브랜드 경험으로 확장한 캠페인 디자인 작업입니다.'
     ],
     live: 'https://min0117.github.io/funkita/',
-    layout: { col: '9 / 13', ratio: '4 / 5', offset: '16vw' }
+    layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw', fit: 'contain', bg: '#000' }   // vertical video: shown whole on black
   },
   {
     id: 'yanolja',
@@ -80,7 +81,7 @@ window.PROJECTS = [
       { img: 'assets/work/yanolja/s03.webp', title: '국내레저', text: '인기 장소와 취향별 레저를 나눠 둘러보는 흐름을 만들었습니다.' },
       { img: 'assets/work/yanolja/s04.webp', title: '교통', text: '출발지와 도착지를 티켓처럼 보여주고 수단별 가격을 비교합니다.' }
     ],
-    layout: { col: '3 / 13', ratio: '16 / 9', offset: '0vw' }
+    layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw' }
   },
   {
     id: 'retone',
@@ -105,7 +106,7 @@ window.PROJECTS = [
       { img: 'assets/work/retone/s05.jpg', title: '판매자 채팅', text: '구매 전 궁금한 점을 판매자에게 바로 묻고 거래를 이어갑니다.' },
       { img: 'assets/work/retone/s11.jpg', title: '톤 태그 등록', text: '판매할 때 어울리는 톤을 함께 지정해 맞는 구매자에게 닿게 합니다.' }
     ],
-    layout: { col: '1 / 7', ratio: '16 / 9', offset: '0vw' }
+    layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw' }
   },
   {
     id: 'shape-color',
@@ -128,6 +129,6 @@ window.PROJECTS = [
       { img: 'assets/vc-bon.jpg', title: '本', text: '종이를 겹친 획으로 ‘기본이 구조를 만든다’를 형태로 보여줍니다.' },
       { img: 'assets/vc-force.jpg', title: 'FORCE', text: '단단한 금속 글자와 휘어지는 문장으로 힘의 방향을 표현했습니다.' }
     ],
-    layout: { col: '7 / 13', ratio: '16 / 9', offset: '10vw' }
+    layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw' }
   }
 ];

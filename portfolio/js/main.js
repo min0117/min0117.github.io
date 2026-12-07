@@ -87,7 +87,7 @@
     if (first && PROJECTS[0]) first.href = `#work-${PROJECTS[0].id}`;
     $('#workGrid').innerHTML = PROJECTS.map((p, i) => {
       const l = p.layout || {};
-      const style = [l.col && `--col:${l.col}`, l.ratio && `--ratio:${l.ratio}`, l.offset && `--offset:${l.offset}`].filter(Boolean).join(';');
+      const style = [l.col && `--col:${l.col}`, l.ratio && `--ratio:${l.ratio}`, l.offset && `--offset:${l.offset}`, l.fit && `--fit:${l.fit}`, l.bg && `--mbg:${l.bg}`].filter(Boolean).join(';');
       return `
       <a class="w-card" href="#work-${p.id}" style="${style}" aria-label="${p.title} — ${p.category}, ${p.year}">
         <div class="w-media"><div class="w-par">${media(p.cover, `alt="" loading="${i < 2 ? 'eager' : 'lazy'}"`)}${p.hover ? `<img class="w-hover" src="${p.hover}" alt="" loading="lazy">` : ''}</div></div>
