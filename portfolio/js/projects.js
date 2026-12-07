@@ -103,7 +103,7 @@ window.PROJECTS = [
       { type: 'gallery', label: 'UI Kit', title: '티켓과 스탬프로 통일한 컴포넌트', imgs: ['assets/work/yanolja/uikit.webp'] },
       { type: 'gallery', label: 'Wireframe', title: '정보의 순서부터 다시 정리', cols: 4, imgs: ['assets/work/yanolja/wf-home.webp', 'assets/work/yanolja/wf-ticket.webp', 'assets/work/yanolja/wf-leisure.webp', 'assets/work/yanolja/wf-traffic.webp'] },
       { type: 'solutions', label: 'Solution', title: '광고는 줄이고, 여행 경험을 먼저',
-        note: '화면에 마우스를 올리면 전체 스크롤을 볼 수 있어요.',
+        note: '각 화면 안에서 스크롤하면 전체 화면을 볼 수 있어요.',
         items: [
           { img: 'assets/work/yanolja/sol-home.webp', tag: '홈', points: [['감성 중심 추천 콘텐츠', '감성 키워드로 취향에 맞는 여행을 추천합니다.'], ['콘텐츠 탐색 강화', '인기 콘텐츠와 지역별 숙소를 메인에 배치했습니다.']] },
           { img: 'assets/work/yanolja/sol-ticket.webp', tag: '티켓', points: [['광고 중심 구조 축소', '배너 크기를 줄이고 탐색 흐름을 강화했습니다.']] },
@@ -164,22 +164,46 @@ window.PROJECTS = [
     id: 'shape-color',
     title: 'Shape & Color',
     category: 'Visual Communication',
-    year: '2025',
+    year: '2026',
     summary: '기본 형태와 색의 반복으로 구조를 만든 포스터 시리즈',
     cover: 'assets/work/shape-color-thumb.jpg',
-    images: ['assets/work/shape-color-cover.jpg'],
-    roles: ['Visual Communication', 'Poster'],
+    images: ['assets/work/sc/cover.jpg'],
+    roles: ['Visual Communication', 'Typography', 'Poster'],
     description: [
-      '형태와 색의 관계를 탐구하고, 단순한 조형 요소를 반복·분할하며 화면 안에서 새로운 구조를 만든 포스터 작업입니다.',
-      '기본 형태를 반복·분할·배치하며 화면의 균형과 리듬을 조절했고, 색의 대비와 조화를 통해 시각적 흐름을 구성했습니다.'
+      '서체 분석부터 형태, 색, 이미지까지 시각 언어의 기본 요소를 하나씩 다룬 네 개의 작업입니다.',
+      '각 챕터마다 요소를 분석하고, 그 결과를 포스터로 완성했습니다.'
     ],
-    accent: '#1f5df2',
-    screensLead: '같은 원리, 다른 표정. 기본 형태를 반복하고 나누어 만든 네 장의 포스터입니다.',
-    screens: [
-      { img: 'assets/vc-wave.jpg', title: 'WAVE', text: '반원을 겹쳐 쌓아 파도의 흐름과 리듬을 표현했습니다.' },
-      { img: 'assets/vc-depth.jpg', title: 'DEPTH', text: '사각 분할과 색의 명도로 깊어지는 바다를 나타냈습니다.' },
-      { img: 'assets/vc-bon.jpg', title: '本', text: '종이를 겹친 획으로 ‘기본이 구조를 만든다’를 형태로 보여줍니다.' },
-      { img: 'assets/vc-force.jpg', title: 'FORCE', text: '단단한 금속 글자와 휘어지는 문장으로 힘의 방향을 표현했습니다.' }
+    accent: '#1F7BFF',
+    caseStudy: [
+      { type: 'chapter', label: '본고딕 · Noto Sans KR', title: '균형 잡힌 가독성',
+        text: '획 굵기 대비가 거의 없는 균일한 스트로크와 단순한 구조를 분석하고, 자간·행간·크기·굵기가 정보의 위계를 어떻게 바꾸는지 실험했습니다.',
+        blocks: [
+          { label: 'Specimen', imgs: ['assets/work/sc/ko-glyphs.jpg', 'assets/work/sc/ko-family.jpg'], cols: 2 },
+          { label: 'Poster', imgs: ['assets/work/sc/ko-poster1.jpg', 'assets/work/sc/ko-poster2.jpg'], cols: 2 },
+          { label: '크기와 무게의 타이포그래피', imgs: ['assets/work/sc/ko-poster3.jpg'] }
+        ] },
+      { type: 'chapter', label: 'Montserrat', title: '기하학적 구조',
+        text: '원과 직선으로 이루어진 Geometric Sans의 특징을 Helvetica와 비교하고, 간격과 굵기에 따라 달라지는 리듬을 포스터로 표현했습니다.',
+        blocks: [
+          { label: 'Specimen', imgs: ['assets/work/sc/en-hero.jpg', 'assets/work/sc/en-compare.jpg'], cols: 2 },
+          { label: 'Poster', imgs: ['assets/work/sc/en-poster1.jpg', 'assets/work/sc/en-poster2.jpg'], cols: 2 },
+          { label: 'Size · Weight · Texture', imgs: ['assets/work/sc/en-poster3.jpg'] }
+        ] },
+      { type: 'chapter', label: '형태와 컬러풀 배색', title: '바다의 움직임과 고요함',
+        text: '파도의 곡선은 반원으로, 심해의 깊이는 사각형 레이어로 단순화했습니다. 바다에서 뽑은 블루 계열에 핑크·옐로 포인트를 더해 리듬을 만들었습니다.',
+        blocks: [
+          { imgs: ['assets/work/sc/sc-hero.jpg'] },
+          { label: 'Shape · Color', imgs: ['assets/work/sc/sc-shape.jpg', 'assets/work/sc/sc-palette.jpg'], cols: 2 },
+          { label: '형태 발견 요소', imgs: ['assets/work/sc/sc-elements.jpg'] },
+          { label: 'Poster', imgs: ['assets/work/sc/sc-posters.jpg'] }
+        ] },
+      { type: 'chapter', label: '이미지, 실사의 위력', title: 'Form of Silence',
+        text: '발레하는 손과 발에서 정적인 아름다움과 긴장감을 찾았습니다. Cormorant Garamond와 마루부리로 고전적인 분위기를 더하고, 기하 도형으로 균형을 잡았습니다.',
+        blocks: [
+          { imgs: ['assets/work/sc/im-hero.jpg'], dark: true },
+          { label: 'Process', imgs: ['assets/work/sc/im-step1.jpg', 'assets/work/sc/im-step2.jpg'], cols: 2, dark: true },
+          { label: 'Poster', imgs: ['assets/work/sc/im-posters.jpg'], dark: true }
+        ] }
     ],
     layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw' }
   }
