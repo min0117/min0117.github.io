@@ -442,6 +442,20 @@
     });
   }
 
+  /* home sentence: keep "흩어진 조각을" and "하나로." the same distance from the CONNECTS box, centred on it */
+  function alignHomeCopy() {
+    const sel = $('.desk .select'), l = $('.desk .big.ko.end'), r = $('.desk .big-r.ko'), desk = $('#desk');
+    if (!sel || !l || !r) return;
+    if (matchMedia('(max-width:768px)').matches) { [l, r].forEach(e => { e.style.left = e.style.top = ''; }); return; }
+    const d = desk.getBoundingClientRect(), s = sel.getBoundingClientRect(), gap = s.height * .22;
+    const cy = s.top - d.top + s.height / 2;
+    l.style.left = (s.left - d.left - gap) + 'px'; l.style.top = (cy - l.offsetHeight / 2) + 'px';
+    r.style.left = (s.right - d.left + gap) + 'px'; r.style.top = (cy - r.offsetHeight / 2) + 'px';
+  }
+  addEventListener('resize', alignHomeCopy);
+  (document.fonts && document.fonts.ready || Promise.resolve()).then(alignHomeCopy);
+  requestAnimationFrame(alignHomeCopy);
+
   /* ---------- 5. Main (folder) + About — unchanged ---------- */
   /* ---------- 5. HOME (Main + About on one desktop) ---------- */
   const desk = $('#desk');

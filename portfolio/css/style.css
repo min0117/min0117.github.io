@@ -62,7 +62,7 @@ p{margin:0}
 .select{height:calc(156*var(--u));padding:0 calc(22*var(--u));display:flex;align-items:center}
 .select-fill{position:absolute;inset:0;background:#9fbde9;opacity:.62;transform-origin:left}
 .select-word{position:relative;margin:0;color:#fff;font-weight:600;font-size:calc(150*var(--u));letter-spacing:-.06em;line-height:1}
-.select-word .line{padding:0 .02em}
+.select-word .line{padding:0 .12em 0 .04em}
 .select-edge{position:absolute;top:0;bottom:0;width:calc(3*var(--u));background:#1f5df2}
 .select-edge.l{left:0;transform-origin:bottom}
 .select-edge.r{right:0;transform-origin:top}
