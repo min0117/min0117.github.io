@@ -447,12 +447,13 @@
     const sel = $('.desk .select'), l = $('.desk .big.ko.end'), r = $('.desk .big-r.ko'), desk = $('#desk');
     if (!sel || !l || !r) return;
     if (matchMedia('(max-width:768px)').matches) { [l, r].forEach(e => { e.style.left = e.style.top = ''; }); return; }
-    const d = desk.getBoundingClientRect(), s = sel.getBoundingClientRect(), gap = s.height * .22;
-    const cy = s.top - d.top + s.height / 2;
-    l.style.left = (s.left - d.left - gap) + 'px'; l.style.top = (cy - l.offsetHeight / 2) + 'px';
-    r.style.left = (s.right - d.left + gap) + 'px'; r.style.top = (cy - r.offsetHeight / 2) + 'px';
+    if (!sel.offsetWidth || !l.offsetWidth) return;          // home hidden (e.g. mid-transition): try again later
+    const sx = sel.offsetLeft, sy = sel.offsetTop, sw = sel.offsetWidth, sh = sel.offsetHeight, gap = sh * .22, cy = sy + sh / 2;
+    l.style.left = (sx - gap) + 'px'; l.style.top = (cy - l.offsetHeight / 2) + 'px';   // .end shifts it left by its own width
+    r.style.left = (sx + sw + gap) + 'px'; r.style.top = (cy - r.offsetHeight / 2) + 'px';
   }
   addEventListener('resize', alignHomeCopy);
+  if (window.ResizeObserver) { const ro = new ResizeObserver(() => alignHomeCopy()); ['.desk .select', '.desk .big.ko.end', '.desk .big-r.ko'].forEach(q => { const e = $(q); e && ro.observe(e); }); }
   (document.fonts && document.fonts.ready || Promise.resolve()).then(alignHomeCopy);
   requestAnimationFrame(alignHomeCopy);
 
@@ -464,6 +465,7 @@
   // home intro: frame draws, photo settles, text lines rise, the word gets "selected",
   // folders drop in, then the cursor glides over to a folder
   function homeIntro() {
+    alignHomeCopy();
     const tl = gsap.timeline({ defaults: { ease: EASE.text } });
     tl.from('.brace', { yPercent: 120, opacity: 0, duration: 1, stagger: .06 }, 0)
       .fromTo('.frame', { clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0% 0 0)', duration: 1.6, ease: EASE.mask }, .1)
