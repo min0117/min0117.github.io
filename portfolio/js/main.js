@@ -127,6 +127,11 @@
           <div class="cs-colors">${s.colors.map(([c, n, d]) => `<div class="cs-color"><i style="background:${c}"></i><b>${n}</b><small>${c}</small><span>${d}</span></div>`).join('')}</div>
           <div class="cs-icons">${s.imgs.map(x => im(x)).join('')}</div>
         </div>`,
+      features: s => `<div class="cs-feats">${s.items.map(it => `<div class="cs-feat">
+          <div class="cs-feat-t"><span class="cs-tag">${it.tag}</span><b>${it.title}</b><span>${it.text}</span></div>
+          <div class="cs-feat-i n${it.imgs.length}">${it.imgs.map(x => im(x)).join('')}</div></div>`).join('')}</div>`,
+      flow: s => `<ol class="cs-flow">${s.items.map((it, n) => `<li>${im(it.img)}<span class="cs-step">STEP ${n + 1}</span><span>${it.text}</span></li>`).join('')}</ol>`,
+      benefits: s => `<div class="cs-bens">${s.items.map((it, n) => `<div class="cs-ben">${im(it.img)}<span class="cs-num">${pad(n + 1)}</span><b>${it.title}</b><span>${it.text}</span></div>`).join('')}</div>`,
       gallery: s => `<div class="cs-gallery" style="--cols:${s.cols || 1}">${s.imgs.map(x => im(x)).join('')}</div>`,
       solutions: s => `${s.note ? `<p class="cs-note">${s.note}</p>` : ''}<div class="cs-sols">${s.items.map(it => `<figure class="cs-sol">
           <div class="cs-scroll">${im(it.img)}</div>

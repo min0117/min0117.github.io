@@ -399,3 +399,27 @@ a:hover .link-line::after,a:focus-visible .link-line::after{transform:scaleX(1);
 }
 .cs>*,.cs-problems>*,.cs-sols>*,.cs-gallery>*,.cs-icons>*,.cs-fonts>*,.cs-colors>*,.cs-persona>*,.cs-pn>*,.cs-keys>*{min-width:0}
 .p-images{min-width:0}
+/* features / flow / benefits */
+.cs-feats{display:flex;flex-direction:column;gap:1.2vw}
+.cs-feat{display:grid;grid-template-columns:1fr 1.3fr;gap:2vw;align-items:center;background:#fdf3f4;border-radius:1vw;padding:2.6vw 3vw}
+.cs-feat-t{display:flex;flex-direction:column;gap:.5vw;font-size:.9vw;line-height:1.6;color:#555}
+.cs-feat-t b{font-size:1.4vw;color:var(--w-ink);font-weight:600;margin-top:.4vw}
+.cs-feat-i{display:flex;justify-content:center;gap:1.2vw}
+.cs-feat-i img{width:11vw;height:auto;display:block;filter:drop-shadow(0 .6vw 1vw rgba(150,40,60,.12))}
+.cs-feat-i.n2 img:nth-child(2){margin-top:3vw}
+.cs-flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:1.2vw;counter-reset:s}
+.cs-flow li{display:flex;flex-direction:column;gap:.4vw;font-size:.8vw;line-height:1.5;color:#555;position:relative}
+.cs-flow img{width:100%;height:auto;display:block;margin-bottom:.8vw;filter:drop-shadow(0 .5vw .8vw rgba(150,40,60,.1))}
+.cs-flow li:not(:last-child)::after{content:"→";position:absolute;right:-1vw;top:9vw;color:var(--cs);font-size:.9vw}
+.cs-step{font-size:.7vw;font-weight:600;letter-spacing:.06em;color:var(--cs)}
+.cs-bens{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2vw}
+.cs-ben{background:#fdf3f4;border-radius:1vw;padding:1.6vw;display:flex;flex-direction:column;gap:.4vw;font-size:.82vw;line-height:1.55;color:#555}
+.cs-ben img{width:70%;height:auto;align-self:center;margin-bottom:1vw;mix-blend-mode:multiply}
+.cs-ben b{font-size:1vw;color:var(--cs);font-weight:600}
+@media (max-width:768px){
+  .cs-feats{gap:4vw}.cs-feat{grid-template-columns:1fr;padding:7vw 6vw;gap:6vw;border-radius:3vw}
+  .cs-feat-t{font-size:3.3vw;gap:1.4vw}.cs-feat-t b{font-size:4.8vw}
+  .cs-feat-i{gap:4vw}.cs-feat-i img{width:38vw}.cs-feat-i.n2 img:nth-child(2){margin-top:8vw}
+  .cs-flow{grid-template-columns:1fr 1fr;gap:7vw 4vw}.cs-flow li{font-size:3.2vw;gap:1vw}.cs-flow li::after{display:none}.cs-step{font-size:2.8vw}
+  .cs-bens{grid-template-columns:1fr 1fr;gap:3vw}.cs-ben{padding:5vw;border-radius:3vw;font-size:3.1vw;gap:1vw}.cs-ben b{font-size:3.8vw}
+}

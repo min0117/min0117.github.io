@@ -127,14 +127,36 @@ window.PROJECTS = [
       '맞춤형 제품 탐색과 상세 정보, 판매자 채팅 등의 거래 기능을 설계하여 사용자에게는 효율적인 소비 경험을 제공하고, 화장품의 지속 가능한 재사용을 유도하는 UI/UX 디자인 작업입니다.'
     ],
     // key screens shown under the images on the project page (optional)
-    accent: '#E8506A',
-    panel: '#FEF4F5',
-    screensLead: '퍼스널 컬러 진단부터 거래까지, 한 흐름으로 이어지는 핵심 화면입니다.',
-    screens: [
-      { img: 'assets/work/retone/s01.jpg', title: '톤 맞춤 추천', text: '홈에서 내 퍼스널 컬러에 맞는 제품을 먼저 보여줍니다.' },
-      { img: 'assets/work/retone/s03.jpg', title: '한눈에 보는 상태', text: '사용감과 잔량, 가격을 상세 화면 한 장에 정리했습니다.' },
-      { img: 'assets/work/retone/s05.jpg', title: '판매자 채팅', text: '구매 전 궁금한 점을 판매자에게 바로 묻고 거래를 이어갑니다.' },
-      { img: 'assets/work/retone/s11.jpg', title: '톤 태그 등록', text: '판매할 때 어울리는 톤을 함께 지정해 맞는 구매자에게 닿게 합니다.' }
+    accent: '#F0425E',
+    caseStudy: [
+      { type: 'overview', label: 'Overview', title: '내 톤에 맞는 화장품을 찾다',
+        text: 'Retone은 퍼스널 컬러 기반 중고 화장품 거래 플랫폼입니다. 톤이 맞지 않아 쓰지 않는 화장품을, 그 톤이 잘 맞는 사람에게 연결합니다.' },
+      { type: 'concept', label: 'Concept', title: 'Retone', text: '중고 화장품, 이제는 걱정 없이.',
+        keywords: [['더 알맞게', '제품 · 내 톤에 맞는 추천'], ['더 안심되게', '거래 · 상태와 정보를 한눈에'], ['더 합리적으로', '소비 · 필요한 만큼만']] },
+      { type: 'features', label: 'Key Features', title: '찾고, 묻고, 고르는 흐름',
+        items: [
+          { tag: '홈', title: '맞춤 상품 탐색', text: '내 톤에 맞는 제품을 쉽게 탐색할 수 있습니다.', imgs: ['assets/work/retone/s01.jpg'] },
+          { tag: '카테고리', title: '카테고리별 상품 탐색', text: '원하는 브랜드의 제품을 한눈에 탐색할 수 있습니다.', imgs: ['assets/work/retone/s02.jpg'] },
+          { tag: '제품상세', title: '제품 정보 확인', text: '잔량, 개봉 여부, 사용 횟수, 유통기한까지 한 화면에서 확인합니다.', imgs: ['assets/work/retone/s03.jpg'] },
+          { tag: '채팅', title: '판매자와 소통', text: '거래 전 궁금한 내용을 직접 문의할 수 있습니다.', imgs: ['assets/work/retone/s04.jpg', 'assets/work/retone/s05.jpg'] },
+          { tag: '좋아요', title: '관심 상품 관리', text: '관심 있는 제품을 저장하고 판매 전까지 확인할 수 있습니다.', imgs: ['assets/work/retone/s06.jpg', 'assets/work/retone/s07.jpg'] },
+          { tag: '마이페이지', title: '마이페이지', text: '내 거래와 활동을 한눈에 관리할 수 있습니다.', imgs: ['assets/work/retone/s13.jpg'] }
+        ] },
+      { type: 'flow', label: 'Selling Flow', title: '5단계로 끝나는 판매 등록',
+        items: [
+          { img: 'assets/work/retone/s08.jpg', text: '제품 상태를 보여줄 사진 등록' },
+          { img: 'assets/work/retone/s09.jpg', text: '브랜드·카테고리·가격 등 기본 정보 입력' },
+          { img: 'assets/work/retone/s10.jpg', text: '잔량과 사용 횟수 등 상태 입력' },
+          { img: 'assets/work/retone/s11.jpg', text: '제품과 어울리는 퍼스널 컬러 설정' },
+          { img: 'assets/work/retone/s12.jpg', text: '제품에 맞는 피부타입 등록' }
+        ] },
+      { type: 'benefits', label: 'Benefit', title: 'Retone이 만드는 4가지 변화',
+        items: [
+          { img: 'assets/work/retone/b1.png', title: '구매 실패 감소', text: '나에게 맞는 제품을 선택할 수 있습니다.' },
+          { img: 'assets/work/retone/b2.png', title: '불필요한 소비 절감', text: '필요한 제품만 구매해 합리적으로 소비합니다.' },
+          { img: 'assets/work/retone/b3.png', title: '화장품 재순환', text: '쓰지 않는 화장품을 필요한 사람에게 연결합니다.' },
+          { img: 'assets/work/retone/b4.png', title: '중고 거래 신뢰 향상', text: '상태와 거래 정보를 확인하며 안심하고 거래합니다.' }
+        ] }
     ],
     layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw' }
   },
