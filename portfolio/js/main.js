@@ -114,11 +114,11 @@
       overview: () => '',
       problems: s => `<div class="cs-problems">${s.items.map((it, n) => `<figure class="cs-prob">${im(it.img)}<figcaption><span class="cs-badge">!</span><b>${it.title}</b><span>${it.text}</span></figcaption></figure>`).join('')}</div>`,
       persona: s => `<div class="cs-persona">
-          <div class="cs-who">${im(s.img, 'cs-avatar')}<b>${s.name}</b><span>${s.meta}</span></div>
-          <div class="cs-said"><p class="cs-quote">“${s.quote}”</p>
-            <p class="cs-tags">${s.tags.map(t => `<span>#${t}</span>`).join('')}</p>
-            <div class="cs-pn"><div><h3>Pain point</h3><ul>${s.pain.map(x => `<li>${x}</li>`).join('')}</ul></div>
-            <div><h3>Need</h3><ul>${s.need.map(x => `<li>${x}</li>`).join('')}</ul></div></div></div>
+          <div class="cs-pp">${im(s.img, 'cs-avatar')}<div class="cs-pp-t"><b>${s.name}</b><span>${s.meta}</span>
+            <p class="cs-tags">${s.tags.map(t => `<span>#${t}</span>`).join('')}</p></div></div>
+          <p class="cs-quote">“${s.quote}”</p>
+          <div class="cs-pn"><div class="pain"><h3>Pain point</h3><ul>${s.pain.map(x => `<li>${x}</li>`).join('')}</ul></div>
+            <div class="need"><h3>Need</h3><ul>${s.need.map(x => `<li>${x}</li>`).join('')}</ul></div></div>
         </div>`,
       concept: s => `<div class="cs-concept"><p class="cs-concept-t">${s.title}</p><p class="cs-concept-d">${s.text}</p>
           <ul class="cs-keys">${s.keywords.map(([k, d]) => `<li><b>${k}</b><span>${d}</span></li>`).join('')}</ul></div>`,

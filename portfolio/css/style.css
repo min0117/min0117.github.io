@@ -320,19 +320,23 @@ a:hover .link-line::after,a:focus-visible .link-line::after{transform:scaleX(1);
 .cs-prob b{font-size:.98vw;color:var(--w-ink);font-weight:600}
 .cs-badge{display:inline-grid;place-items:center;width:1.3vw;height:1.3vw;border-radius:50%;background:var(--cs);color:#fff;font-size:.75vw;font-weight:700;margin-bottom:.3vw}
 /* persona */
-.cs-persona{display:grid;grid-template-columns:15vw 1fr;gap:3vw;align-items:start;background:#f5f7fc;border-radius:1vw;padding:3vw}
-.cs-who{display:flex;flex-direction:column;gap:.4vw}
-.cs-avatar{width:100%;height:auto;margin-bottom:1vw}
-.cs-who b{font-size:1.7vw;font-weight:700}
-.cs-who span{font-size:.85vw;color:#666;line-height:1.5}
-.cs-quote{margin:0;font-size:1.75vw;line-height:1.4;font-weight:600;letter-spacing:-.03em}
-.cs-tags{display:flex;flex-wrap:wrap;gap:.5vw;margin:1.4vw 0 2vw}
-.cs-tags span{font-size:.8vw;padding:.4vw .8vw;border-radius:2vw;background:#fff;color:#444}
-.cs-pn{display:grid;grid-template-columns:1fr 1fr;gap:1.2vw}
-.cs-pn>div{background:#fff;border-radius:.7vw;padding:1.4vw 1.4vw 1.2vw}
-.cs-pn h3{margin:0 0 .8vw;font-size:.78vw;letter-spacing:.06em;text-transform:uppercase;color:var(--cs);font-weight:600}
-.cs-pn ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:.5vw;font-size:.85vw;line-height:1.5;color:#333}
-.cs-pn li::before{content:"·";margin-right:.4em;color:var(--cs)}
+.cs-persona{display:flex;flex-direction:column;gap:2.2vw;background:linear-gradient(160deg,color-mix(in srgb,var(--cs) 9%,#fff),#fff 70%);border:1px solid color-mix(in srgb,var(--cs) 14%,#fff);border-radius:1.2vw;padding:3vw}
+.cs-pp{display:flex;align-items:center;gap:1.6vw}
+.cs-avatar{width:7.5vw;height:7.5vw;flex:none;border-radius:50%;box-shadow:0 0 0 .35vw #fff,0 .8vw 1.6vw rgba(50,108,255,.18)}
+.cs-pp-t{display:flex;flex-direction:column;gap:.3vw}
+.cs-pp-t b{font-size:1.6vw;font-weight:700;letter-spacing:-.02em}
+.cs-pp-t>span{font-size:.85vw;color:#666}
+.cs-tags{display:flex;flex-wrap:wrap;gap:.4vw;margin:.5vw 0 0}
+.cs-tags span{font-size:.75vw;padding:.3vw .8vw;border-radius:2vw;background:color-mix(in srgb,var(--cs) 12%,#fff);color:var(--cs);font-weight:500}
+.cs-quote{margin:0;font-size:1.9vw;line-height:1.4;font-weight:600;letter-spacing:-.03em;padding-left:1.4vw;border-left:3px solid var(--cs)}
+.cs-pn{display:grid;grid-template-columns:1fr 1fr;gap:1vw}
+.cs-pn>div{background:#fff;border-radius:.8vw;padding:1.4vw 1.5vw;box-shadow:0 .3vw 1vw rgba(20,40,110,.05)}
+.cs-pn h3{margin:0 0 .8vw;font-size:.75vw;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+.cs-pn .pain h3{color:#e2556b}.cs-pn .need h3{color:var(--cs)}
+.cs-pn ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:.55vw;font-size:.88vw;line-height:1.5;color:#333}
+.cs-pn li{display:flex;gap:.5em}
+.cs-pn .pain li::before{content:"✕";color:#e2556b;font-size:.8em;padding-top:.15em}
+.cs-pn .need li::before{content:"✓";color:var(--cs);font-weight:700}
 /* concept */
 .cs-concept{background:var(--cs);color:#fff;border-radius:1vw;padding:4.5vw 4vw;display:flex;flex-direction:column;gap:1.2vw}
 .cs-concept-t{margin:0;font:600 4vw/1 var(--f-sans);letter-spacing:-.04em}
@@ -379,10 +383,9 @@ a:hover .link-line::after,a:focus-visible .link-line::after{transform:scaleX(1);
   .cs-prob figcaption,.cs-sol figcaption{font-size:3.1vw;gap:1vw}
   .cs-prob b,.cs-sol figcaption b{font-size:3.6vw}
   .cs-badge{width:4.4vw;height:4.4vw;font-size:2.6vw}
-  .cs-persona{grid-template-columns:1fr;padding:6vw;gap:6vw;border-radius:3vw}
-  .cs-avatar{width:40vw}
-  .cs-who b{font-size:6vw}.cs-who span{font-size:3.2vw}
-  .cs-quote{font-size:5.4vw}
+  .cs-persona{padding:6vw;gap:6vw;border-radius:3vw}
+  .cs-pp{gap:4vw}.cs-avatar{width:22vw;height:22vw}.cs-pp-t b{font-size:5.6vw}.cs-pp-t>span{font-size:3vw}
+  .cs-quote{font-size:5vw;padding-left:3vw}
   .cs-tags{gap:2vw;margin:4vw 0}.cs-tags span{font-size:3vw;padding:1.4vw 3vw}
   .cs-pn{grid-template-columns:1fr;gap:3vw}.cs-pn>div{padding:4vw;border-radius:2.4vw}
   .cs-pn h3{font-size:2.8vw}.cs-pn ul{font-size:3.3vw;gap:1.6vw}
