@@ -77,7 +77,7 @@
   // a cover/image path ending in .mp4 or .webm becomes a muted looping video (poster = same name .jpg)
   const isVideo = src => /\.(mp4|webm)$/i.test(src);
   const media = (src, attrs = '') => isVideo(src)
-    ? `<video src="${src}" poster="${src.replace(/\.(mp4|webm)$/i, '.jpg')}" ${reduce ? '' : 'autoplay'} muted loop playsinline preload="metadata" ${attrs}></video>`
+    ? `<video src="${src}" poster="${src.replace(/\.(mp4|webm)$/i, '.jpg')}" ${reduce ? '' : 'autoplay'} muted loop playsinline preload="auto" ${attrs}></video>`
     : `<img src="${src}" ${attrs}>`;
   const line = (txt, cls = '') => `<span class="line"><span${cls ? ` class="${cls}"` : ''}>${txt}</span></span>`;
 
@@ -133,6 +133,10 @@
           <div class="cs-feat-i n${it.imgs.length}">${it.imgs.map(x => im(x)).join('')}</div></div>`).join('')}</div>`,
       flow: s => `<ol class="cs-flow">${s.items.map((it, n) => `<li>${im(it.img)}<span class="cs-step">STEP ${n + 1}</span><span>${it.text}</span></li>`).join('')}</ol>`,
       benefits: s => `<div class="cs-bens">${s.items.map((it, n) => `<div class="cs-ben">${im(it.img)}<span class="cs-num">${pad(n + 1)}</span><b>${it.title}</b><span>${it.text}</span></div>`).join('')}</div>`,
+      site: s => `<div class="cs-site" data-site><div class="cs-site-tabs" role="tablist">${s.pages.map((pg, n) => `<button type="button" role="tab" data-pg="${n}" aria-selected="${!n}">${pg[0]}</button>`).join('')}</div>
+          <div class="cs-site-win"><div class="cs-site-bar"><i></i><i></i><i></i><span>${s.url}</span></div>
+          <div class="cs-site-view">${s.pages.map((pg, n) => `<img src="${pg[1]}" alt="${pg[0]}" loading="lazy" class="${n ? '' : 'on'}">`).join('')}</div></div>
+          <p class="cs-site-cap">${s.pages[0][2]}</p></div>`,
       gallery: s => `<div class="cs-gallery" style="--cols:${s.cols || 1}">${s.imgs.map(x => isVideo(x) ? media(x, 'class="cs-vid"') : im(x)).join('')}</div>`,
       solutions: s => `${s.note ? `<p class="cs-note">${s.note}</p>` : ''}<div class="cs-sols">${s.items.map(it => `<figure class="cs-sol">
           <div class="cs-scroll" data-lenis-prevent tabindex="0" aria-label="${it.tag} 화면 전체 보기">${im(it.img)}</div>
@@ -236,6 +240,18 @@
     lb.hidden = false; requestAnimationFrame(() => lb.classList.add('on')); lenis && lenis.stop && lenis.stop();
   }
 
+  function siteTabs() {
+    $$('[data-site]').forEach(w => {
+      const btn = $$('[data-pg]', w), img = $$('.cs-site-view img', w), cap = $('.cs-site-cap', w);
+      const caps = PROJECTS.flatMap(p => p.caseStudy || []).find(s => s.type === 'site' && s.pages[0][1] === img[0].getAttribute('src')).pages.map(x => x[2]);
+      let k = 0, t;
+      const set = n => { k = n; btn.forEach((b, i) => b.setAttribute('aria-selected', i === n)); img.forEach((m, i) => m.classList.toggle('on', i === n)); cap.textContent = caps[n]; };
+      const auto = () => { clearInterval(t); t = setInterval(() => { if (!w.isConnected) return clearInterval(t); set((k + 1) % img.length); }, 3200); };
+      btn.forEach((b, i) => b.addEventListener('click', () => { set(i); auto(); }));
+      w.addEventListener('mouseenter', () => clearInterval(t)); w.addEventListener('mouseleave', auto);
+      auto();
+    });
+  }
   function renderProject(id) {
     const i = PROJECTS.findIndex(p => p.id === id), p = PROJECTS[i];
     const next = PROJECTS[(i + 1) % PROJECTS.length];
@@ -276,6 +292,7 @@
       </section>`;
     document.title = `${p.title} — 박민서 Work`;
     labSetup();
+    siteTabs();
   }
 
   /* ---------- 3. router + page transition ---------- */

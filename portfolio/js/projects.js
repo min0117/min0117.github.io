@@ -50,16 +50,14 @@ window.PROJECTS = [
     caseStudy: [
       { type: 'overview', label: 'Overview', title: '감정과 행동 사이에 틈을 만듭니다',
         text: 'emora는 서로 다른 감정이 얽힌 복합 감정을 알아차리고, 충동적으로 반응하기 전 잠시 멈출 틈을 만들어 주는 스마트워치 · 모바일 감정 케어 서비스입니다.' },
-      { type: 'gallery', label: 'Background', title: '여러 감정이 함께하는 우리의 일상',
-        text: '설레면서 불안하고, 후련하면서 허전한 감정은 충동적인 소비나 회피로 이어지기 쉽습니다.', imgs: ['assets/work/emora/background.jpg'] },
-      { type: 'gallery', label: 'Research', title: '충동 유형이 다른 4인의 심층 인터뷰',
-        text: '인터뷰에서 뽑은 니즈와 인사이트를 바탕으로 두 명의 페르소나를 만들었습니다.', cols: 2, imgs: ['assets/work/emora/research.jpg', 'assets/work/emora/persona.jpg'] },
+      { type: 'site', label: 'Website', title: '주요 화면', url: 'emora2026.github.io',
+        pages: [['Main', 'assets/work/emora/web-top.jpg', '손안의 emora로 시작하는 첫 화면'], ['Overview', 'assets/work/emora/web-overview.jpg', '복잡한 마음을 알아차리고 틈을 만드는 서비스 소개'],
+                ['Solution', 'assets/work/emora/web-solution.jpg', '복합 감정이 충동 행동이 되기 전 작은 틈'], ['Features', 'assets/work/emora/web-features.jpg', '감지 → 확인 → 회복 → 관리 → 공유, 다섯 단계의 핵심 기능'],
+                ['Brand', 'assets/work/emora/web-brand.jpg', '러셀의 감정 원형 모델에서 출발한 로고']] },
       { type: 'gallery', label: 'Core Feature', title: '워치 알림에서 시작하는 감정 확인',
         text: '생체 신호가 평소와 다르면 워치가 먼저 묻고, 감정과 상황·충동을 고르면 맞춤 케어 3가지를 제안합니다.', imgs: ['assets/work/emora/core.mp4'] },
       { type: 'concept', label: 'Design Concept', title: 'Flow like emotion', text: '감정처럼 흐르고, 유리처럼 투명하게. 그라데이션과 유리 질감으로 마음이 움직이는 순간을 표현했습니다.',
-        keywords: [['Flexible', '감정에 따라 바뀌는 농도와 색'], ['Soft', '둥근 모서리와 낮은 대비'], ['Connected', '카드가 하나의 흐름으로']] },
-      { type: 'gallery', label: 'Brand', title: '러셀의 감정 원형 모델에서 출발한 로고',
-        text: '원형을 중심으로 곡선이 겹쳐지며 복합 감정의 공존과 유기적인 변화를 표현합니다.', cols: 2, imgs: ['assets/work/emora/logo.jpg', 'assets/work/emora/color.jpg', 'assets/work/emora/icon.jpg'] }
+        keywords: [['Flexible', '감정에 따라 바뀌는 농도와 색'], ['Soft', '둥근 모서리와 낮은 대비'], ['Connected', '카드가 하나의 흐름으로']] }
     ],
    // optional: shows a "Visit website" link on the project page
     layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw' }
@@ -82,16 +80,14 @@ window.PROJECTS = [
     caseStudy: [
       { type: 'overview', label: 'Overview', title: '나만의 방식으로, 수영을 즐기다',
         text: '2004년 멜버른에서 시작해 27개국에 전개된 수영 브랜드 FUNKITA. 속도와 기록을 말하는 경쟁 브랜드와 달리, 패턴과 개성으로 국내 인지도를 넓히는 캠페인을 기획했습니다.' },
+      { type: 'site', label: 'Website', title: '주요 화면', url: 'min0117.github.io/funkita',
+        pages: [['Main', 'assets/work/funkita/web-main.jpg', 'TOO BOLD TO BLEND IN. 캠페인 첫 화면'], ['Overview', 'assets/work/funkita/web-overview.jpg', '브랜드 현황과 시장 조사'],
+                ['Visual Guide', 'assets/work/funkita/web-guide.jpg', 'Archivo Black + Gmarket Sans, 수영장 블루 컬러 시스템'], ['Contents', 'assets/work/funkita/web-contents.jpg', '포스터 · 옥외광고 · SNS 콘텐츠'],
+                ['Ending', 'assets/work/funkita/web-ending.jpg', '캠페인 로고 모션으로 마무리']] },
       { type: 'concept', label: 'Campaign Concept', title: 'TOO BOLD TO BLEND IN.', text: '평범함에 섞이기엔 너무 대담하니까. 각자의 수영 방식이 만드는 서로 다른 물결을 FUNKITA의 컬러와 프린트로 표현합니다.',
         keywords: [['Originality', '대담한 컬러와 프린트'], ['Fun', '에너지 넘치는 경험'], ['Performance', '훈련을 지원하는 기능성']] },
-      { type: 'system', label: 'Design System', title: '섞이지 않는 것은, 반짝인다',
-        fonts: [['Archivo Black', 'Regular', '굵고 단단한 헤드라인'], ['Gmarket Sans', 'Light · Medium · Bold', '친근한 본문']],
-        colors: [['#437FB0', 'Pool Blue', '메인'], ['#64B2C4', 'Aqua', '메인'], ['#E58CA4', 'Coral Pink', '포인트'], ['#E8BC50', 'Star Yellow', '포인트']],
-        imgs: [] },
       { type: 'gallery', label: 'Poster', title: '로우 앵글과 과감한 포즈로 개성을 강조', cols: 3, imgs: ['assets/work/funkita/poster-01.jpg', 'assets/work/funkita/poster-03.jpg', 'assets/work/funkita/poster-02.jpg'] },
-      { type: 'gallery', label: 'OOH Mockup', title: '일상 속에서도 돋보이는 캠페인', cols: 3, imgs: ['assets/work/funkita/mockup-shopwindow.jpg', 'assets/work/funkita/mockup-busstop.jpg', 'assets/work/funkita/mockup-billboard.jpg'] },
-      { type: 'gallery', label: 'Instagram', title: '피드 9장과 스토리 3편', cols: 4, imgs: ['assets/work/funkita/feed-mockup.jpg', 'assets/work/funkita/story-01.mp4', 'assets/work/funkita/story-02.mp4', 'assets/work/funkita/story-03.mp4'] },
-      { type: 'gallery', label: 'Web', title: '캠페인을 담은 웹 메인 화면', imgs: ['assets/work/funkita/web-pc.jpg'] }
+      { type: 'gallery', label: 'Instagram', title: '피드 9장과 스토리 3편', cols: 4, imgs: ['assets/work/funkita/feed-mockup.jpg', 'assets/work/funkita/story-01.mp4', 'assets/work/funkita/story-02.mp4', 'assets/work/funkita/story-03.mp4'] }
     ],
 
     layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw' }
