@@ -49,9 +49,10 @@ p{margin:0}
 .big b{font-weight:700;letter-spacing:-.06em}
 .big .line{padding-bottom:.04em}
 .ko{font-family:"Noto Sans KR",var(--f-sans);letter-spacing:-.045em}
-.big.ko{line-height:1.08}
+.big.ko{font-size:calc(64*var(--u));font-weight:400;line-height:1.15;letter-spacing:-.03em}
+.big-r.ko{font-size:calc(54*var(--u))}
 .big.ko b{font-weight:700;letter-spacing:-.05em}
-.big-r.ko{line-height:1.12}
+.big-r.ko{line-height:1.2}
 .select-word.ko{font-weight:700;letter-spacing:-.04em}
 .big-r{font-size:calc(88*var(--u));line-height:.94}
 
@@ -107,6 +108,8 @@ p{margin:0}
   .me{width:calc(900*var(--u));height:calc(1138*var(--u))}
   .big{font-size:calc(150*var(--u))}
   .big-r{font-size:calc(82*var(--u))}
+  .big.ko{font-size:calc(88*var(--u))}
+  .big-r.ko{font-size:calc(68*var(--u))}
   .select{height:calc(160*var(--u));padding:0 calc(20*var(--u))}
   .select-word{font-size:calc(150*var(--u))}
   .folder-ic{width:calc(230*var(--u));gap:calc(12*var(--u))}
