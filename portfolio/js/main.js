@@ -108,7 +108,7 @@
   /* ---------- case study sections (project.caseStudy) ---------- */
   function caseStudy(p) {
     if (!p.caseStudy) return '';
-    const head = (s, k) => `<header class="cs-head"><span class="cs-num">${pad(k + 1)}</span><span class="cs-label">${s.label}</span>${s.title && s.type !== 'concept' ? `<h2 class="cs-title">${s.title}</h2>` : ''}${s.text && s.type !== 'concept' ? `<p class="cs-text">${s.text}</p>` : ''}</header>`;
+    const head = (s, k) => `<header class="cs-head"><span class="cs-num">${s.type === 'outro' ? '—' : pad(k + 1)}</span><span class="cs-label">${s.label}</span>${s.title && s.type !== 'concept' ? `<h2 class="cs-title">${s.title}</h2>` : ''}${s.text && s.type !== 'concept' ? `<p class="cs-text">${s.text}</p>` : ''}</header>`;
     const im = (src, cls = '') => `<img class="${cls}" src="${src}" alt="" loading="lazy">`;
     const body = {
       overview: () => '',
