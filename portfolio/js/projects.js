@@ -6,6 +6,7 @@
    and the numbers 01, 02 … are given automatically.
 
    ▸ IMAGES (이미지 교체 위치)
+     Thumbnails share one look: 2400×1350, mockups centred on the project colour.
      cover   – the image shown on the WORK page (.mp4 / .webm plays as a muted loop;
                put a .jpg with the same name next to it as the still frame)
      hover   – (optional) image that fades in when the WORK card is hovered
@@ -36,8 +37,8 @@ window.PROJECTS = [
     category: 'UI/UX Design',
     year: '2026',
     summary: '감정 변화를 기록하고 스스로 돌보도록 돕는 감정 관리 앱',
-    cover: 'assets/work/emora-logo.jpg',
-    hover: 'assets/work/emora-mockup-43.jpg',   // optional: image shown when the WORK card is hovered
+    cover: 'assets/work/emora-thumb.jpg',
+    hover: 'assets/work/emora-logo.jpg',   // optional: image shown when the WORK card is hovered
     images: ['assets/work/emora-mockup.jpg'],
     roles: ['UI/UX Design', 'Graduation Project'],
     description: ['일상 속 감정 변화와 충동적 행동에 주목하여, 사용자가 자신의 감정을 이해하고 능동적으로 관리할 수 있도록 설계했습니다.'],
@@ -50,7 +51,7 @@ window.PROJECTS = [
     category: 'Branding',
     year: '2026',
     summary: '‘TOO BOLD TO BLEND IN.’ 대담한 개성을 보여주는 수영복 브랜드 캠페인',
-    cover: 'assets/work/funkita-cover.mp4',   // video thumbnail (poster: funkita-cover.jpg)
+    cover: 'assets/work/funkita-thumb.mp4',   // video thumbnail (poster: funkita-thumb.jpg)
     images: ['assets/work/funkita-campaign.jpg'],
     roles: ['Branding', 'Campaign Design'],
     description: [
@@ -58,7 +59,7 @@ window.PROJECTS = [
       '‘TOO BOLD TO BLEND IN.’을 중심으로 강렬한 색채와 역동적인 그래픽을 활용해 브랜드의 시각적 정체성을 강화하고, 이를 SNS 콘텐츠와 공간, 다양한 브랜드 경험으로 확장한 캠페인 디자인 작업입니다.'
     ],
     live: 'https://min0117.github.io/funkita/',
-    layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw', fit: 'contain', bg: '#000' }   // vertical video: shown whole on black
+    layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw' }
   },
   {
     id: 'yanolja',
@@ -66,7 +67,7 @@ window.PROJECTS = [
     category: 'UI/UX Design',
     year: '2025',
     summary: '복잡한 여행 앱을 필요한 정보부터 보이도록 다시 정리한 리디자인',
-    cover: 'assets/work/yanolja-cover.jpg',
+    cover: 'assets/work/yanolja-thumb.jpg',
     images: ['assets/work/yanolja-cover.jpg', 'assets/work/yanolja/icons.webp'],
     roles: ['UI/UX Design', 'Redesign'],
     description: [
@@ -89,7 +90,7 @@ window.PROJECTS = [
     category: 'UI/UX Design',
     year: '2026',
     summary: '퍼스널 컬러로 잘 맞는 제품을 연결하는 중고 화장품 거래 앱',
-    cover: 'assets/work/retone-cover.jpg',
+    cover: 'assets/work/retone-thumb.jpg',
     images: ['assets/work/retone-cover.jpg'],
     roles: ['UI/UX Design', 'App Design'],
     description: [
@@ -114,7 +115,7 @@ window.PROJECTS = [
     category: 'Visual Communication',
     year: '2025',
     summary: '기본 형태와 색의 반복으로 구조를 만든 포스터 시리즈',
-    cover: 'assets/work/shape-color-cover.jpg',
+    cover: 'assets/work/shape-color-thumb.jpg',
     images: ['assets/work/shape-color-cover.jpg'],
     roles: ['Visual Communication', 'Poster'],
     description: [
