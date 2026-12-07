@@ -50,14 +50,22 @@ window.PROJECTS = [
     caseStudy: [
       { type: 'overview', label: 'Overview', title: '감정과 행동 사이에 틈을 만듭니다',
         text: 'emora는 서로 다른 감정이 얽힌 복합 감정을 알아차리고, 충동적으로 반응하기 전 잠시 멈출 틈을 만들어 주는 스마트워치 · 모바일 감정 케어 서비스입니다.' },
+      { type: 'gallery', label: 'Research', title: '충동 유형이 다른 4인의 심층 인터뷰',
+        text: '“감정을 알고 싶다”, “충동 대신 다른 행동을 하고 싶다”는 니즈를 찾고, 이를 바탕으로 두 명의 페르소나를 만들었습니다.', cols: 2, imgs: ['assets/work/emora/research.jpg', 'assets/work/emora/persona.jpg'] },
       { type: 'concept', label: 'Design Concept', title: 'Flow like emotion', text: '감정처럼 흐르고, 유리처럼 투명하게. 그라데이션과 유리 질감으로 마음이 움직이는 순간을 표현했습니다.',
         keywords: [['Flexible', '감정에 따라 바뀌는 농도와 색'], ['Soft', '둥근 모서리와 낮은 대비'], ['Connected', '카드가 하나의 흐름으로']] },
       { type: 'gallery', label: 'Core Feature', title: '워치 알림에서 시작하는 감정 확인',
         text: '생체 신호가 평소와 다르면 워치가 먼저 묻고, 감정과 상황·충동을 고르면 맞춤 케어 3가지를 제안합니다.', imgs: ['assets/work/emora/core.mp4'] },
+      { type: 'features', label: 'App Screens', title: '기록하고, 돌아보고, 나누는 앱',
+        items: [
+          { tag: '홈', title: '오늘의 감정 흐름', text: '감정에 따라 색과 형태가 바뀌는 그라데이션으로 지금 내 마음 상태를 한눈에 보여줍니다.', imgs: ['assets/work/emora-mockup-43.jpg'] },
+          { tag: '아카이브', title: '일간 · 주간 감정 리포트', text: '시간대별 감정과 주요 감정 비율을 정리하고, 어떤 케어가 도움이 됐는지 돌아봅니다.', imgs: ['assets/work/emora/archive.mp4'] },
+          { tag: '서클', title: '감정을 나누는 서클', text: '가까운 사람과 오늘의 감정 카드를 공유하며 서로의 마음을 살핍니다.', imgs: ['assets/work/emora/circle.mp4'] }
+        ] },
       { type: 'outro', label: 'Takeaway', learned: '감정을 ‘기록’이 아니라 ‘행동 전의 틈’으로 다루면서, 기능보다 개입하는 타이밍이 경험을 결정한다는 걸 배웠습니다.', next: '실제 워치 사용 테스트로 알림 빈도와 문구가 부담 없이 받아들여지는지 검증해 보고 싶습니다.' }
     ],
    // optional: shows a "Visit website" link on the project page
-    layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw' }
+    layout: { col: '3 / 11', ratio: '16 / 9', offset: '0vw' }
   },
   {
     id: 'funkita',
@@ -94,7 +102,7 @@ window.PROJECTS = [
       { type: 'outro', label: 'Takeaway', learned: '하나의 메시지를 로고·포스터·SNS·공간으로 확장하며, 캠페인은 결국 일관된 톤을 지키는 일이라는 걸 체감했습니다.', next: '모션과 숏폼 콘텐츠를 더 발전시켜, 정적인 그래픽보다 움직임으로 브랜드 에너지를 전달해 보고 싶습니다.' }
     ],
 
-    layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw' }
+    layout: { col: '3 / 11', ratio: '16 / 9', offset: '0vw' }
   },
   {
     id: 'yanolja',
@@ -144,7 +152,7 @@ window.PROJECTS = [
         ] },
       { type: 'outro', label: 'Takeaway', learned: '기존 서비스를 분석해 광고와 정보의 우선순위를 다시 세우며, 리디자인은 ‘더하기’보다 ‘덜어내기’에 가깝다는 걸 배웠습니다.', next: '실제 사용자 테스트로 탐색 시간이 얼마나 줄었는지 수치로 확인해 보고 싶습니다.' }
     ],
-    layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw' }
+    layout: { col: '3 / 11', ratio: '16 / 9', offset: '0vw' }
   },
   {
     id: 'retone',
@@ -192,11 +200,11 @@ window.PROJECTS = [
         ] },
       { type: 'outro', label: 'Takeaway', learned: '퍼스널 컬러라는 기준 하나로 탐색과 거래를 연결하며, 서비스의 핵심 기준이 명확할수록 화면이 단순해진다는 걸 느꼈습니다.', next: '거래 신뢰를 높이기 위한 검수·후기 흐름을 더 구체적으로 설계해 보고 싶습니다.' }
     ],
-    layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw' }
+    layout: { col: '3 / 11', ratio: '16 / 9', offset: '0vw' }
   },
   {
     id: 'shape-color',
-    title: 'Shape & Color',
+    title: 'Visual Language Study',
     category: 'Visual Communication',
     year: '2026',
     summary: '서체 · 형태 · 색 · 이미지, 네 챕터로 풀어낸 시각 언어 실험',
@@ -244,6 +252,6 @@ window.PROJECTS = [
     caseStudy: [
       { type: 'outro', label: 'Takeaway', learned: '서체·형태·색·이미지를 하나씩 분석하고 포스터로 옮기며, 감각보다 근거를 가지고 시각 요소를 고르는 습관이 생겼습니다.', next: '분석한 원칙을 브랜드나 UI 작업에도 적용해, 하나의 시각 언어로 이어지는 작업을 해 보고 싶습니다.' }
     ],
-    layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw' }
+    layout: { col: '3 / 11', ratio: '16 / 9', offset: '0vw' }
   }
 ];
