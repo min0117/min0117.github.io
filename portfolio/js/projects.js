@@ -54,7 +54,7 @@ window.PROJECTS = [
     category: 'Branding',
     year: '2026',
     summary: '‘TOO BOLD TO BLEND IN.’ 대담한 개성을 보여주는 수영복 브랜드 캠페인',
-    cover: 'assets/work/funkita-cover.mp4',   // original logo animation (poster: funkita-cover.jpg)
+    cover: 'assets/work/funkita-cover.mp4',   // logo motion (poster: funkita-cover.jpg)
     images: ['assets/work/funkita-campaign.jpg'],
     roles: ['Branding', 'Campaign Design'],
     description: [
@@ -62,7 +62,7 @@ window.PROJECTS = [
       '‘TOO BOLD TO BLEND IN.’을 중심으로 강렬한 색채와 역동적인 그래픽을 활용해 브랜드의 시각적 정체성을 강화하고, 이를 SNS 콘텐츠와 공간, 다양한 브랜드 경험으로 확장한 캠페인 디자인 작업입니다.'
     ],
     live: 'https://min0117.github.io/funkita/',
-    layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw', fit: 'contain', bg: '#000' }
+    layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw' }
   },
   {
     id: 'yanolja',
