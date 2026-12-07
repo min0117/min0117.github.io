@@ -130,7 +130,7 @@
       chapter: s => s.blocks.map(b => `<div class="cs-block${b.dark ? ' dark' : ''}">${b.label ? `<p class="cs-blabel">${b.label}</p>` : ''}<div class="cs-bgrid" style="--cols:${b.cols || 1}">${b.imgs.map(x => im(x)).join('')}</div></div>`).join(''),
       features: s => `<div class="cs-feats">${s.items.map(it => `<div class="cs-feat">
           <div class="cs-feat-t"><span class="cs-tag">${it.tag}</span><b>${it.title}</b><span>${it.text}</span></div>
-          <div class="cs-feat-i n${it.imgs.length}">${it.imgs.map(x => im(x)).join('')}</div></div>`).join('')}</div>`,
+          <div class="cs-feat-i n${it.imgs.length}">${it.imgs.map(x => isVideo(x) ? media(x) : im(x)).join('')}</div></div>`).join('')}</div>`,
       flow: s => `<ol class="cs-flow">${s.items.map((it, n) => `<li>${im(it.img)}<span class="cs-step">STEP ${n + 1}</span><span>${it.text}</span></li>`).join('')}</ol>`,
       benefits: s => `<div class="cs-bens">${s.items.map((it, n) => `<div class="cs-ben${it.tone ? ' t-' + it.tone : ''}">${im(it.img)}<span class="cs-num">${pad(n + 1)}</span><b>${it.title}</b><span>${it.text}</span></div>`).join('')}</div>`,
       site: s => `<div class="cs-site" data-site><div class="cs-site-tabs" role="tablist">${s.pages.map((pg, n) => `<button type="button" role="tab" data-pg="${n}" aria-selected="${!n}">${pg[0]}</button>`).join('')}</div>
