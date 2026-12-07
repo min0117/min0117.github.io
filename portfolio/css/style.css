@@ -355,7 +355,8 @@ a:hover .link-line::after,a:focus-visible .link-line::after{transform:scaleX(1);
 .cs-color small{color:var(--w-mute);font-size:.72vw}
 .cs-color span{color:#555}
 .cs-icons{display:grid;grid-template-columns:1fr 1fr;gap:1.2vw;background:#f5f7fc;border-radius:1vw;padding:2vw}
-.cs-icons img,.cs-gallery img{width:100%;height:auto;display:block}
+.cs-icons img,.cs-gallery img,.cs-gallery video{width:100%;height:auto;display:block}
+.cs-gallery{align-items:start}
 .cs-gallery{display:grid;grid-template-columns:repeat(var(--cols),1fr);gap:1.4vw;background:#f5f7fc;border-radius:1vw;padding:2.4vw}
 /* solutions: long screens that scroll on hover */
 .cs-note{margin:-1.6vw 0 2vw 4vw;font-size:.8vw;color:var(--w-mute)}
