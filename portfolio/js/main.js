@@ -50,7 +50,7 @@
     text: 1.2, stagger: .08, border: 1.7,
     page: 1.0, pageLift: '-7rem',
     mask: 1.3, maskScale: 1.6,
-    parallax: 6             // [ADDED] parallax travel in % of the image height
+    parallax: 3             // [ADDED] parallax travel in % of the image height
   };
 
   if (hasG) gsap.registerPlugin(ScrollTrigger);
@@ -100,6 +100,7 @@
             <span>${p.year}</span>
           </span></span>
         </div>
+        ${p.summary ? `<p class="w-sum">${p.summary}</p>` : ''}
       </a>`;
     }).join('');
   }
@@ -302,12 +303,8 @@
       gsap.set(img, { scale: 1.18 });
       const open = () => gsap.timeline()
         .to(box, { clipPath: 'inset(0% 0% 0% 0%)', duration: T.mask, ease: EASE.mask }, 0)
-        .to(img, { scale: 1.06, duration: T.maskScale, ease: EASE.text }, 0);
+        .to(img, { scale: 1, duration: T.maskScale, ease: EASE.text }, 0);   // ends at full size so nothing is cropped
       ScrollTrigger.create({ trigger: box, start: 'top 92%', once: true, onEnter: () => gsap.delayedCall(i < 2 ? .25 + i * .12 : 0, open) });
-      gsap.fromTo(img, { yPercent: -3 }, {                    // [ADDED] light parallax
-        yPercent: 3, ease: 'none',
-        scrollTrigger: { trigger: box, start: 'top bottom', end: 'bottom top', scrub: true }
-      });
     });
   }
 
