@@ -76,12 +76,18 @@ window.PROJECTS = [
     caseStudy: [
       { type: 'overview', label: 'Overview', title: '나만의 방식으로, 수영을 즐기다',
         text: '2004년 멜버른에서 시작해 27개국에 전개된 수영 브랜드 FUNKITA. 속도와 기록을 말하는 경쟁 브랜드와 달리, 패턴과 개성으로 국내 인지도를 넓히는 캠페인을 기획했습니다.' },
-      { type: 'site', label: 'Website', title: '주요 화면', url: 'min0117.github.io/funkita',
-        pages: [['Main', 'assets/work/funkita/web-main.jpg', 'TOO BOLD TO BLEND IN. 캠페인 첫 화면'], ['Overview', 'assets/work/funkita/web-overview.jpg', '브랜드 현황과 시장 조사'],
-                ['Visual Guide', 'assets/work/funkita/web-guide.jpg', 'Archivo Black + Gmarket Sans, 수영장 블루 컬러 시스템'], ['Contents', 'assets/work/funkita/web-contents.jpg', '포스터 · 옥외광고 · SNS 콘텐츠'],
-                ['Ending', 'assets/work/funkita/web-ending.jpg', '캠페인 로고 모션으로 마무리']] },
       { type: 'concept', label: 'Campaign Concept', title: 'TOO BOLD TO BLEND IN.', text: '평범함에 섞이기엔 너무 대담하니까. 각자의 수영 방식이 만드는 서로 다른 물결을 FUNKITA의 컬러와 프린트로 표현합니다.',
         keywords: [['Originality', '대담한 컬러와 프린트'], ['Fun', '에너지 넘치는 경험'], ['Performance', '훈련을 지원하는 기능성']] },
+      { type: 'gallery', label: 'Campaign Logo', title: '볼드함은 그대로, 획은 물결처럼',
+        text: '기존 FUNKITA 로고의 강렬하고 볼드한 인상은 유지하면서, 글자의 획과 실루엣을 물결처럼 유연한 곡선으로 바꿨습니다. 레터링을 조각으로 나눠 한 글자씩 튀어 오르듯 등장하고, 통통 튀는 바운스로 반복되는 로고 모션을 만들었습니다.',
+        imgs: ['assets/work/funkita-cover.mp4'] },
+      { type: 'benefits', label: 'Symbol', title: '섞이지 않는 것은, 반짝인다',
+        text: '레터링 위에 떠오른 별은 평범함에 섞이지 않는 ‘나’를 상징합니다. 남들과 같지 않다는 건 결국 특‘별’하다는 뜻이니까요.',
+        items: [
+          { img: 'assets/work/funkita/star.svg', title: '8 Points', text: '정해진 방향 없이 사방으로 뻗는 8개의 꼭짓점 — 각자의 방식으로 자유롭게 수영하는 에너지.' },
+          { img: 'assets/work/funkita/star.svg', title: 'Yellow on Blue', text: '청량한 블루 위에서 가장 먼저 눈에 띄는 옐로 — 배경에 묻히지 않는 개성.' },
+          { img: 'assets/work/funkita/star.svg', title: 'Stand Alone', text: '레터링 없이 별 하나만으로도 캠페인이 떠오르도록, 굿즈·SNS에서 단독 심볼로 활용합니다.' }
+        ] },
       { type: 'gallery', label: 'Poster', title: '로우 앵글과 과감한 포즈로 개성을 강조', cols: 3, imgs: ['assets/work/funkita/poster-01.jpg', 'assets/work/funkita/poster-03.jpg', 'assets/work/funkita/poster-02.jpg'] },
       { type: 'gallery', label: 'Instagram', title: '피드 9장과 스토리 3편', cols: 4, imgs: ['assets/work/funkita/feed-mockup.jpg', 'assets/work/funkita/story-01.mp4', 'assets/work/funkita/story-02.mp4', 'assets/work/funkita/story-03.mp4'] }
     ],
