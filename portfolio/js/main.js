@@ -105,6 +105,36 @@
     }).join('');
   }
 
+  /* ---------- case study sections (project.caseStudy) ---------- */
+  function caseStudy(p) {
+    if (!p.caseStudy) return '';
+    const head = (s, k) => `<header class="cs-head"><span class="cs-num">${pad(k + 1)}</span><span class="cs-label">${s.label}</span>${s.title && s.type !== 'concept' ? `<h2 class="cs-title">${s.title}</h2>` : ''}${s.text && s.type !== 'concept' ? `<p class="cs-text">${s.text}</p>` : ''}</header>`;
+    const im = (src, cls = '') => `<img class="${cls}" src="${src}" alt="" loading="lazy">`;
+    const body = {
+      overview: () => '',
+      problems: s => `<div class="cs-problems">${s.items.map((it, n) => `<figure class="cs-prob">${im(it.img)}<figcaption><span class="cs-badge">!</span><b>${it.title}</b><span>${it.text}</span></figcaption></figure>`).join('')}</div>`,
+      persona: s => `<div class="cs-persona">
+          <div class="cs-who">${im(s.img, 'cs-avatar')}<b>${s.name}</b><span>${s.meta}</span></div>
+          <div class="cs-said"><p class="cs-quote">“${s.quote}”</p>
+            <p class="cs-tags">${s.tags.map(t => `<span>#${t}</span>`).join('')}</p>
+            <div class="cs-pn"><div><h3>Pain point</h3><ul>${s.pain.map(x => `<li>${x}</li>`).join('')}</ul></div>
+            <div><h3>Need</h3><ul>${s.need.map(x => `<li>${x}</li>`).join('')}</ul></div></div></div>
+        </div>`,
+      concept: s => `<div class="cs-concept"><p class="cs-concept-t">${s.title}</p><p class="cs-concept-d">${s.text}</p>
+          <ul class="cs-keys">${s.keywords.map(([k, d]) => `<li><b>${k}</b><span>${d}</span></li>`).join('')}</ul></div>`,
+      system: s => `<div class="cs-system">
+          <div class="cs-fonts">${s.fonts.map(([f, w, d], n) => `<div class="cs-font${n ? ' serif' : ''}"><span class="cs-aa">Aa</span><b>${f}</b><small>${w}</small><span>${d}</span></div>`).join('')}</div>
+          <div class="cs-colors">${s.colors.map(([c, n, d]) => `<div class="cs-color"><i style="background:${c}"></i><b>${n}</b><small>${c}</small><span>${d}</span></div>`).join('')}</div>
+          <div class="cs-icons">${s.imgs.map(x => im(x)).join('')}</div>
+        </div>`,
+      gallery: s => `<div class="cs-gallery" style="--cols:${s.cols || 1}">${s.imgs.map(x => im(x)).join('')}</div>`,
+      solutions: s => `${s.note ? `<p class="cs-note">${s.note}</p>` : ''}<div class="cs-sols">${s.items.map(it => `<figure class="cs-sol">
+          <div class="cs-scroll">${im(it.img)}</div>
+          <figcaption><span class="cs-tag">${it.tag}</span>${it.points.map(([t, d]) => `<b>${t}</b><span>${d}</span>`).join('')}</figcaption></figure>`).join('')}</div>`
+    };
+    return `<div class="cs" style="--cs:${p.accent || 'var(--w-blue)'}">${p.caseStudy.map((s, k) => `<section class="cs-sec cs-s-${s.type}">${head(s, k)}${(body[s.type] || (() => ''))(s)}</section>`).join('')}</div>`;
+  }
+
   function renderProject(id) {
     const i = PROJECTS.findIndex(p => p.id === id), p = PROJECTS[i];
     const next = PROJECTS[(i + 1) % PROJECTS.length];
@@ -139,6 +169,7 @@
               <figcaption><span class="p-screen-num">${pad(k + 1)}</span><b>${s.title}</b><span>${s.text}</span></figcaption>
             </figure>`).join('')}</div>
           </section>` : ''}
+          ${caseStudy(p)}
         </div>
       </section>`;
     document.title = `${p.title} — 박민서 Work`;

@@ -15,6 +15,9 @@
                Put two paths in [ ] to show them side by side.
      Put your files in assets/ and change the paths below.
 
+   ▸ CASE STUDY (optional) – caseStudy: [{ type: 'overview' | 'problems' | 'persona' | 'concept' |
+     'system' | 'gallery' | 'solutions', label, title, … }] – see the Yanolja entry for every field.
+
    ▸ SCREENS (optional) – a row of key screens under the images:
      screens: [{ img, title, text }], screensLead, plus accent / panel colours
 
@@ -65,22 +68,48 @@ window.PROJECTS = [
     id: 'yanolja',
     title: 'Yanolja Redesign',
     category: 'UI/UX Design',
-    year: '2025',
+    year: '2026',
     summary: '복잡한 여행 앱을 필요한 정보부터 보이도록 다시 정리한 리디자인',
     cover: 'assets/work/yanolja-thumb.jpg',
-    images: ['assets/work/yanolja-cover.jpg', 'assets/work/yanolja/icons.webp'],
+    images: ['assets/work/yanolja/hero.jpg'],
     roles: ['UI/UX Design', 'Redesign'],
     description: [
       '야놀자 앱의 복잡한 정보 구조를 분석하고, 사용자가 필요한 정보를 빠르게 찾을 수 있도록 화면의 우선순위와 구성을 재정리했습니다.',
       '블루 톤과 여행 오브제를 활용해 직관적이고 일관된 사용자 경험을 구성한 UI/UX 리디자인 작업입니다.'
     ],
-    accent: '#2F6BEA',
-    screensLead: '자주 쓰는 기능이 먼저 보이도록, 화면마다 정보의 순서를 다시 세웠습니다.',
-    screens: [
-      { img: 'assets/work/yanolja/s01.webp', title: '홈', text: '숙소·교통·레저를 아이콘 하나로 바로 찾도록 첫 화면을 정리했습니다.' },
-      { img: 'assets/work/yanolja/s02.webp', title: '티켓', text: '공연과 전시를 장르별로 나눠 원하는 표를 빠르게 고를 수 있습니다.' },
-      { img: 'assets/work/yanolja/s03.webp', title: '국내레저', text: '인기 장소와 취향별 레저를 나눠 둘러보는 흐름을 만들었습니다.' },
-      { img: 'assets/work/yanolja/s04.webp', title: '교통', text: '출발지와 도착지를 티켓처럼 보여주고 수단별 가격을 비교합니다.' }
+    // case study shown under the images (sections render in this order)
+    accent: '#326CFF',
+    caseStudy: [
+      { type: 'overview', label: 'Overview', title: '감성적이고 편안한 여행 경험을 제공하는 플랫폼',
+        text: '야놀자는 단순한 숙소 예약을 넘어, 편안한 휴식과 직관적인 여행 경험을 주는 라이프스타일 여행 서비스입니다. 그런데 지금의 앱은 광고와 정보가 많아 그 경험을 가리고 있었습니다.' },
+      { type: 'problems', label: 'Problem', title: '여행 무드보다 광고가 먼저 보이는 화면',
+        items: [
+          { img: 'assets/work/yanolja/before-1.webp', title: '복잡한 정보 구조', text: '핵심 정보보다 광고가 많아 사용자 피로도가 높습니다.' },
+          { img: 'assets/work/yanolja/before-2.webp', title: '광고 중심 홈 화면', text: '여행 경험보다 프로모션 배너 노출이 강조됩니다.' },
+          { img: 'assets/work/yanolja/before-3.webp', title: '프로모션 중심 레저', text: '경험 탐색보다 혜택 배너가 먼저 보입니다.' },
+          { img: 'assets/work/yanolja/before-4.webp', title: '판매 중심 교통', text: '이동 경험 추천보다 할인 상품이 먼저 강조됩니다.' }
+        ] },
+      { type: 'persona', label: 'Persona', img: 'assets/work/yanolja/persona.webp', name: '김서연', meta: '26세 · 직장인 · 주말 여행을 즐기는 사용자',
+        quote: '복잡한 검색 없이 감성 여행을 찾고 싶어요.', tags: ['감성 여행 추구', '주말 여행 선호', '26세 직장인'],
+        pain: ['정보가 많아 원하는 내용을 찾기 어려움', '광고성 배너로 핵심 정보가 묻힘', '예약·일정 관리가 분산되어 불편함'],
+        need: ['빠르게 여행 정보를 찾고 싶음', '복잡한 비교 없이 직관적으로 예약하고 싶음', '모바일에서 간편하게 일정·예약을 관리하고 싶음'] },
+      { type: 'concept', label: 'Design Concept', title: 'Blue Travel Flow',
+        text: '블루 톤과 여행 오브제로 자유로운 이동감과 감각적인 여행 무드를 만들었습니다.',
+        keywords: [['직관적인', '한눈에 찾는 구조'], ['감각적인', '여행 무드의 비주얼'], ['효율적인', '빠른 탐색과 비교']] },
+      { type: 'system', label: 'Design System', title: '여행의 순간을 기록하는 스탬프 모티프',
+        fonts: [['Pretendard', 'Bold · SemiBold · Medium', '정보 전달과 가독성'], ['마루부리', 'SemiBold · Regular', '감성적인 헤드라인']],
+        colors: [['#326CFF', 'Blue', '브랜드 주요 컬러'], ['#0D308C', 'Navy', '강조 텍스트'], ['#111111', 'Black', '본문 텍스트'], ['#FFFFFF', 'White', '배경 · 카드']],
+        imgs: ['assets/work/yanolja/icons-home.webp', 'assets/work/yanolja/icons-ticket.webp'] },
+      { type: 'gallery', label: 'UI Kit', title: '티켓과 스탬프로 통일한 컴포넌트', imgs: ['assets/work/yanolja/uikit.webp'] },
+      { type: 'gallery', label: 'Wireframe', title: '정보의 순서부터 다시 정리', cols: 4, imgs: ['assets/work/yanolja/wf-home.webp', 'assets/work/yanolja/wf-ticket.webp', 'assets/work/yanolja/wf-leisure.webp', 'assets/work/yanolja/wf-traffic.webp'] },
+      { type: 'solutions', label: 'Solution', title: '광고는 줄이고, 여행 경험을 먼저',
+        note: '화면에 마우스를 올리면 전체 스크롤을 볼 수 있어요.',
+        items: [
+          { img: 'assets/work/yanolja/sol-home.webp', tag: '홈', points: [['감성 중심 추천 콘텐츠', '감성 키워드로 취향에 맞는 여행을 추천합니다.'], ['콘텐츠 탐색 강화', '인기 콘텐츠와 지역별 숙소를 메인에 배치했습니다.']] },
+          { img: 'assets/work/yanolja/sol-ticket.webp', tag: '티켓', points: [['광고 중심 구조 축소', '배너 크기를 줄이고 탐색 흐름을 강화했습니다.']] },
+          { img: 'assets/work/yanolja/sol-leisure.webp', tag: '국내레저', points: [['경험 중심 콘텐츠', '상품 나열보다 경험과 추천 흐름 중심으로 바꿨습니다.']] },
+          { img: 'assets/work/yanolja/sol-traffic.webp', tag: '교통', points: [['교통 경험 중심 구조', '할인 배너보다 이동 탐색이 먼저 보이도록 했습니다.']] }
+        ] }
     ],
     layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw' }
   },
