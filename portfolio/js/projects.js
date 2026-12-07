@@ -50,14 +50,10 @@ window.PROJECTS = [
     caseStudy: [
       { type: 'overview', label: 'Overview', title: '감정과 행동 사이에 틈을 만듭니다',
         text: 'emora는 서로 다른 감정이 얽힌 복합 감정을 알아차리고, 충동적으로 반응하기 전 잠시 멈출 틈을 만들어 주는 스마트워치 · 모바일 감정 케어 서비스입니다.' },
-      { type: 'site', label: 'Website', title: '주요 화면', url: 'emora2026.github.io',
-        pages: [['Main', 'assets/work/emora/web-top.jpg', '손안의 emora로 시작하는 첫 화면'], ['Overview', 'assets/work/emora/web-overview.jpg', '복잡한 마음을 알아차리고 틈을 만드는 서비스 소개'],
-                ['Solution', 'assets/work/emora/web-solution.jpg', '복합 감정이 충동 행동이 되기 전 작은 틈'], ['Features', 'assets/work/emora/web-features.jpg', '감지 → 확인 → 회복 → 관리 → 공유, 다섯 단계의 핵심 기능'],
-                ['Brand', 'assets/work/emora/web-brand.jpg', '러셀의 감정 원형 모델에서 출발한 로고']] },
-      { type: 'gallery', label: 'Core Feature', title: '워치 알림에서 시작하는 감정 확인',
-        text: '생체 신호가 평소와 다르면 워치가 먼저 묻고, 감정과 상황·충동을 고르면 맞춤 케어 3가지를 제안합니다.', imgs: ['assets/work/emora/core.mp4'] },
       { type: 'concept', label: 'Design Concept', title: 'Flow like emotion', text: '감정처럼 흐르고, 유리처럼 투명하게. 그라데이션과 유리 질감으로 마음이 움직이는 순간을 표현했습니다.',
-        keywords: [['Flexible', '감정에 따라 바뀌는 농도와 색'], ['Soft', '둥근 모서리와 낮은 대비'], ['Connected', '카드가 하나의 흐름으로']] }
+        keywords: [['Flexible', '감정에 따라 바뀌는 농도와 색'], ['Soft', '둥근 모서리와 낮은 대비'], ['Connected', '카드가 하나의 흐름으로']] },
+      { type: 'gallery', label: 'Core Feature', title: '워치 알림에서 시작하는 감정 확인',
+        text: '생체 신호가 평소와 다르면 워치가 먼저 묻고, 감정과 상황·충동을 고르면 맞춤 케어 3가지를 제안합니다.', imgs: ['assets/work/emora/core.mp4'] }
     ],
    // optional: shows a "Visit website" link on the project page
     layout: { col: '2 / 12', ratio: '16 / 9', offset: '0vw' }
