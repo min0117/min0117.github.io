@@ -299,7 +299,7 @@
           ${caseStudy(p)}
         </div>
       </section>`;
-    document.title = `${p.title} — 박민서 Work`;
+    document.title = `${p.title} — Portfolio`;
     labSetup();
     siteTabs();
   }
@@ -331,7 +331,7 @@
     closeAllWindows(true);
     Object.values(pages).forEach(p => p.classList.remove('is-active'));
     if (route.page === 'project') renderProject(route.id);
-    else document.title = '박민서 Work';
+    else document.title = 'Portfolio';
     pages[route.page].classList.add('is-active');
     currentKey = keyOf(route);
     scrollToY(0, true);
