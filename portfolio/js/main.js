@@ -583,3 +583,8 @@
   renderWork();
   show(parse(location.hash));
 })();
+
+// copy e-mail
+document.addEventListener('click',e=>{const b=e.target.closest('[data-copy]');if(!b)return;const tip=b.querySelector('.copy-tip');
+  const done=()=>{if(tip){tip.textContent='복사됨';setTimeout(()=>tip.textContent='복사',1400)}};
+  try{navigator.clipboard.writeText(b.dataset.copy).then(done,()=>{const r=document.createRange();r.selectNodeContents(b.firstChild);const s=getSelection();s.removeAllRanges();s.addRange(r)})}catch(_){}});
