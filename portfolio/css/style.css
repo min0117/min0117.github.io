@@ -42,7 +42,7 @@ p{margin:0}
 .brace.r{transform:translateX(-100%)}
 .frame{width:calc(1720*var(--u));height:calc(920*var(--u));border:calc(1.5*var(--u)) dashed #4a4a4a;box-sizing:border-box}
 
-.me{width:calc(569*var(--u));height:calc(720*var(--u));pointer-events:none}
+.me{width:calc(626*var(--u));height:calc(792*var(--u));pointer-events:none}
 .me img{display:block;width:100%;height:100%;object-fit:contain;object-position:bottom}
 
 .big{margin:0;font-weight:300;font-size:calc(132*var(--u));line-height:.9;letter-spacing:-.055em}
@@ -107,7 +107,7 @@ p{margin:0}
   .desk > .at{left:calc(var(--mx)*var(--u));top:calc(var(--my)*var(--u))}
   .brace{font-size:calc(40*var(--u))}
   .frame{width:calc(960*var(--u));height:calc(1890*var(--u))}
-  .me{width:calc(760*var(--u));height:calc(961*var(--u))}
+  .me{width:calc(836*var(--u));height:calc(1057*var(--u))}
   .big{font-size:calc(150*var(--u))}
   .big-r{font-size:calc(82*var(--u))}
   .big.ko{font-size:calc(66*var(--u))}
