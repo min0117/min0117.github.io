@@ -607,3 +607,13 @@ a:hover .link-line::after,a:focus-visible .link-line::after{transform:scaleX(1);
 .p-prev svg{width:.75vw;height:.75vw;transform:rotate(180deg)}
 .p-prev:hover{color:var(--w-ink)}
 @media (max-width:768px){.p-nav{gap:3vw}.p-prev{font-size:3.6vw}.p-prev svg{width:3vw;height:3vw}}
+
+/* contact rows (about-me) */
+.win-contact{margin:28px 0 0;border-top:1px solid rgba(0,0,0,.14)}
+.win-contact div{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid rgba(0,0,0,.14)}
+.win-contact dt{font:500 15px/1.4 var(--f-sans);color:#111}
+.win-contact dd{margin:0;min-width:0}
+.copy-mail{all:unset;cursor:pointer;font:400 15px/1.4 var(--f-sans);color:#111;user-select:text;display:inline-flex;align-items:center;gap:8px;word-break:break-all}
+.copy-mail:hover{color:#1f5df2}
+.copy-tip{font-size:11px;color:#888;border:1px solid rgba(0,0,0,.15);border-radius:20px;padding:1px 7px;transition:.2s}
+.copy-mail:hover .copy-tip{color:#1f5df2;border-color:#1f5df2}
