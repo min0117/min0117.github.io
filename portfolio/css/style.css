@@ -598,3 +598,4 @@ a:hover .link-line::after,a:focus-visible .link-line::after{transform:scaleX(1);
 @media (max-width:768px){.cs-rs{grid-template-columns:1fr 1fr;gap:3vw}.cs-r{padding:4vw;gap:3vw;border-radius:3vw}.cs-r header b{font-size:3.6vw}.cs-r header span{font-size:2.8vw}.cs-r-q{font-size:3.1vw}.cs-r small{font-size:2.4vw}.cs-r-n,.cs-r-i{padding:2.6vw;border-radius:2vw}.cs-r-n p,.cs-r-i p{font-size:3.2vw}}
 
 @media (hover:none){.tl-label small{display:none}}
+.win-school{margin:0 0 10px;font:500 13px/1.4 "Noto Sans KR",var(--f-sans);color:#1f5df2;letter-spacing:-.01em}
