@@ -212,7 +212,7 @@ window.PROJECTS = [
   },
   {
     id: 'shape-color',
-    title: 'Visual Language Study',
+    title: 'Visual Communication',
     category: 'Visual Communication',
     year: '2026',
     summary: '서체 · 형태 · 색 · 이미지, 네 챕터로 풀어낸 시각 언어 실험',
