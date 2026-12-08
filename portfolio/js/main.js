@@ -258,7 +258,7 @@
   }
   function renderProject(id) {
     const i = PROJECTS.findIndex(p => p.id === id), p = PROJECTS[i];
-    const next = PROJECTS[(i + 1) % PROJECTS.length];
+    const next = PROJECTS[(i + 1) % PROJECTS.length], prev = PROJECTS[(i - 1 + PROJECTS.length) % PROJECTS.length];
     const img = src => `<figure class="p-img" style="margin:0">${media(src, `alt="${p.title}"`)}</figure>`;
     $('#page-project').innerHTML = `
       <section class="project" data-id="${p.id}">
@@ -277,9 +277,14 @@
               </div>
             </div>
           </div>
-          <a class="p-next" href="#work-${next.id}">
-            <span class="line"><span style="display:flex;align-items:center;gap:.6em">${ARROW.replace('w-arrow', '')}<span class="link-line">Next project</span><small>${next.title}</small></span></span>
-          </a>
+          <nav class="p-nav" aria-label="다른 작업">
+            <a class="p-next p-prev" href="#work-${prev.id}">
+              <span class="line"><span style="display:flex;align-items:center;gap:.6em">${ARROW.replace('w-arrow', 'p-arr-l')}<span class="link-line">Previous</span><small>${prev.title}</small></span></span>
+            </a>
+            <a class="p-next" href="#work-${next.id}">
+              <span class="line"><span style="display:flex;align-items:center;gap:.6em">${ARROW.replace('w-arrow', '')}<span class="link-line">Next project</span><small>${next.title}</small></span></span>
+            </a>
+          </nav>
         </div>
         <div class="p-images">
           ${(p.images || [p.cover]).map(it => Array.isArray(it) ? `<div class="p-row">${it.map(img).join('')}</div>` : img(it)).join('')}

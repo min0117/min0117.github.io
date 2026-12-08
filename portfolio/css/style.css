@@ -602,3 +602,8 @@ a:hover .link-line::after,a:focus-visible .link-line::after{transform:scaleX(1);
 
 @media (hover:none){.tl-label small{display:none}}
 .win-school{margin:0 0 10px;font:500 13px/1.4 "Noto Sans KR",var(--f-sans);color:#1f5df2;letter-spacing:-.01em}
+.p-nav{display:flex;flex-direction:column;gap:1.2vw}
+.p-prev{font-size:1.1vw;color:var(--w-mute)}
+.p-prev svg{width:.9vw;height:.9vw;transform:rotate(180deg)}
+.p-prev:hover{color:var(--w-ink)}
+@media (max-width:768px){.p-nav{gap:3vw}.p-prev{font-size:3.6vw}.p-prev svg{width:3vw;height:3vw}}
