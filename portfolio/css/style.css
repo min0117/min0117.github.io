@@ -617,3 +617,7 @@ a:hover .link-line::after,a:focus-visible .link-line::after{transform:scaleX(1);
 .copy-mail:hover{color:#1f5df2}
 .mail-arr{font-size:15px;transition:transform .2s}
 .copy-mail:hover .mail-arr{transform:translate(2px,-2px)}
+
+/* solution screens: phone bezel gives the screens breathing room at the sides */
+.cs-scroll{border:.55vw solid #16181f;border-radius:2vw;box-shadow:0 0 0 1px #2a2d36,0 .8vw 2vw rgba(20,40,110,.14)}
+@media (max-width:768px){.cs-scroll{border-width:1.6vw;border-radius:5vw}}
