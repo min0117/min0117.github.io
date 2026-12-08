@@ -459,7 +459,7 @@ a:hover .link-line::after,a:focus-visible .link-line::after{transform:scaleX(1);
 .tl-ch.in>*:nth-child(2){animation-delay:.06s}.tl-ch.in>*:nth-child(3){animation-delay:.12s}.tl-ch.in>*:nth-child(n+4){animation-delay:.18s}
 @keyframes tlIn{from{opacity:0;transform:translateY(2vw)}to{opacity:1;transform:none}}
 .tl-head{display:grid;grid-template-columns:4.4vw 1fr;gap:1.2vw;align-items:start;margin-bottom:1.4vw}
-.tl-num{font:700 2.6vw/1 var(--f-sans);color:#fff;background:var(--cs);padding:.5vw .6vw;text-align:center;transform:rotate(-3deg)}
+.tl-num{font:700 2.6vw/1 var(--f-sans);color:#fff;background:var(--cs);padding:.5vw .6vw;text-align:center}
 .tl-sub{margin:0;font-size:.78vw;letter-spacing:.06em;color:var(--w-mute)}
 .tl-head h3{margin:.4vw 0 .6vw;font-size:2vw;font-weight:600;letter-spacing:-.03em}
 .tl-text{margin:0;font-size:.95vw;line-height:1.75;color:#555;max-width:38vw}

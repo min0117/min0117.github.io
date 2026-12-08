@@ -81,7 +81,7 @@ window.PROJECTS = [
     year: '2026',
     summary: '‘TOO BOLD TO BLEND IN.’ 대담한 개성을 보여주는 수영복 브랜드 캠페인',
     cover: 'assets/work/funkita-cover.mp4',   // logo motion (poster: funkita-cover.jpg)
-    images: ['assets/work/funkita-campaign.jpg'],
+    images: [],
     roles: ['Branding', 'Campaign Design'],
     description: [
       '호주 수영복 브랜드 FUNKITA의 대담한 컬러와 독창적인 패턴에 주목하여, 남들과 다른 개성을 자신감 있게 표현하는 브랜드 캠페인을 기획했습니다.',
@@ -105,7 +105,8 @@ window.PROJECTS = [
           { img: 'assets/work/funkita/star.svg', tone: 'solo', title: 'Stand Alone', text: '레터링 없이 별 하나만으로도 캠페인이 떠오르도록, 굿즈·SNS에서 단독 심볼로 활용합니다.' }
         ] },
       { type: 'gallery', label: 'Poster', title: '로우 앵글과 과감한 포즈로 개성을 강조', cols: 3, imgs: ['assets/work/funkita/poster-01.jpg', 'assets/work/funkita/poster-03.jpg', 'assets/work/funkita/poster-02.jpg'] },
-      { type: 'gallery', label: 'Instagram', title: '피드 9장과 스토리 3편', cols: 4, imgs: ['assets/work/funkita/feed-mockup.jpg', 'assets/work/funkita/story-01.mp4', 'assets/work/funkita/story-02.mp4', 'assets/work/funkita/story-03.mp4'] },
+      { type: 'gallery', label: 'Instagram', title: '하나의 톤으로 이어지는 피드 9장', imgs: ['assets/work/funkita-campaign.jpg'] },
+      { type: 'gallery', label: 'Story', title: '움직이는 스토리 3편', cols: 3, imgs: ['assets/work/funkita/story-01.mp4', 'assets/work/funkita/story-02.mp4', 'assets/work/funkita/story-03.mp4'] },
       { type: 'outro', label: 'Takeaway', learned: '하나의 메시지를 로고·포스터·SNS·공간으로 확장하며, 캠페인은 결국 일관된 톤을 지키는 일이라는 걸 체감했습니다.', next: '모션과 숏폼 콘텐츠를 더 발전시켜, 정적인 그래픽보다 움직임으로 브랜드 에너지를 전달해 보고 싶습니다.' }
     ],
 
