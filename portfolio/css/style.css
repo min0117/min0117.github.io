@@ -615,5 +615,5 @@ a:hover .link-line::after,a:focus-visible .link-line::after{transform:scaleX(1);
 .win-contact dd{margin:0;min-width:0}
 .copy-mail{all:unset;cursor:pointer;font:400 15px/1.4 var(--f-sans);color:#111;user-select:text;display:inline-flex;align-items:center;gap:8px;word-break:break-all}
 .copy-mail:hover{color:#1f5df2}
-.copy-tip{font-size:11px;color:#888;border:1px solid rgba(0,0,0,.15);border-radius:20px;padding:1px 7px;transition:.2s}
-.copy-mail:hover .copy-tip{color:#1f5df2;border-color:#1f5df2}
+.mail-arr{font-size:15px;transition:transform .2s}
+.copy-mail:hover .mail-arr{transform:translate(2px,-2px)}
