@@ -156,10 +156,12 @@ body:has(.page-work.is-active),body:has(.page-project.is-active){background:var(
 .work-count{align-self:flex-start;padding:0 .3em .1em 0;font:500 1.55vw/1 var(--f-sans);letter-spacing:0;margin-top:.9vw}
 
 /* info row: line on top, [ Work ] left, text right (reference .infos-box) */
-.infos{position:relative;display:grid;grid-template-columns:1fr 1fr;align-items:start;padding-top:2.5vw}
+.infos{position:relative;display:grid;grid-template-columns:repeat(12,1fr);column-gap:1.6vw;align-items:start;padding-top:2.5vw}
+.infos>.w-label{grid-column:1/3}
+.infos>.infos-right{grid-column:3/11}
 .w-border{position:absolute;left:0;top:0;width:100%;height:1px;background:var(--w-line);transform-origin:left}
 .infos-right{display:flex;justify-content:space-between;align-items:flex-start;gap:3vw}
-.infos-text{max-width:18vw;margin:0;font-size:1.16vw;line-height:1.2;word-break:keep-all}
+.infos-text{max-width:24vw;margin:0;font-size:1.1vw;line-height:1.6;word-break:keep-all}
 .infos-side{display:flex;flex-direction:column;align-items:flex-end;gap:.45vw;font-size:.94vw}
 
 /* ---------- WORK list ----------
@@ -256,6 +258,7 @@ a:hover .link-line::after,a:focus-visible .link-line::after{transform:scaleX(1);
   .work-title{gap:3vw;font-size:21vw}
   .work-count{font-size:3.6vw;margin-top:2vw}
   .infos{padding-top:6vw;grid-template-columns:1fr 2.6fr}
+  .infos>.w-label,.infos>.infos-right{grid-column:auto}
   .infos-right{flex-direction:column;gap:7vw}
   .infos-text{max-width:none;font-size:4.2vw}
   .infos-side{align-items:flex-start;font-size:3.6vw;gap:2vw}
